@@ -2,24 +2,28 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **382** 条书签 · 最后更新：2026-12-01 09:21（北京时间）
+共 **386** 条书签 · 最后更新：2026-12-03 09:22（北京时间）
 
 ## 目录
 
-- [AI 创作（视频/游戏/3D）](#cat-0) — 98 条
+- [AI 创作（视频/游戏/3D）](#cat-0) — 100 条
 - [自媒体运营与赚钱](#cat-1) — 65 条
 - [翻墙 / VPS / 网络节点](#cat-2) — 61 条
-- [AI 编程与开发工具](#cat-3) — 52 条
+- [AI 编程与开发工具](#cat-3) — 53 条
 - [Grok Bot 玩法](#cat-4) — 38 条
-- [Claude·ChatGPT 账号与订阅](#cat-5) — 35 条
+- [Claude·ChatGPT 账号与订阅](#cat-5) — 36 条
 - [娱乐与其他](#cat-6) — 12 条
 - [学习教育与思维](#cat-7) — 11 条
 - [银行卡与支付](#cat-8) — 10 条
 
 <a id="cat-0"></a>
 
-## AI 创作（视频/游戏/3D）（98）
+## AI 创作（视频/游戏/3D）（100）
 
+- **[可 360° 旋转的有声立体绘本书架](https://x.com/Delroy715/status/2127746865710104915)** — 作者展示一个可 360° 旋转的有声立体绘本书架，内含 10 本共 41 页原创绘本，转到背面能看纸偶如何立在书页上，点「听绘本」会用普通话旁白并自动翻页。  
+  @Delroy715 · 2026-12-01
+- **[用透 Google AI 算力：Antigravity 遥控 Colab](https://x.com/servasyy_ai/status/2127254272651968897)** — 长文讲解如何在普通 MacBook Air 上用 Antigravity + Neon 驱动 google-colab-cli，调用 Google AI 订阅附送的 Colab 算力，实测跑通 Blender 光追曼哈顿城和 MiniMax H3 有声视频，并给出算力账单与避坑经验。  
+  @servasyy_ai · 2026-11-30
 - **[AI 短片：海岛滑板飞向大海](https://x.com/ChrisSlacker/status/2126980799702749238)** — 作者分享一支 16 秒 AI 短片：在梦幻海岛的山间公路上踩滑板飞向大海，画面有翡翠山脉、果冻般海水和宫崎骏风蓝天，并总结超现实风光、追逐运镜、运动模糊等要素，还附上完整提示词。  
   @ChrisSlacker · 2026-11-29
 - **[Claude Code 用 Colab A100 跑 MiniMax H3](https://x.com/JacksAISites/status/2124209115031314491)** — 作者在开通 Google AI Pro 后，让 Claude Code 通过 Colab 连接器自行租用 A100，运行 MiniMax H3 生成带声音的小狗视频，并估算了额度消耗和批量出片成本。  
@@ -481,8 +485,10 @@
 
 <a id="cat-3"></a>
 
-## AI 编程与开发工具（52）
+## AI 编程与开发工具（53）
 
+- **[给 Agent 搭配 Cua 和 ego lite](https://x.com/gkxspace/status/2127375467552587921)** — 作者建议无论用 T3 Code、Orca 还是 Conductor，都配上 Cua 和 ego lite：Cua 可在后台读取原生控件并操控单个桌面软件，ego lite 能同步浏览器登录态，并为每个 Agent 任务开独立后台 Space。  
+  @gkxspace · 2026-11-30
 - **[全栈到桌面端的常用技术栈盘点](https://x.com/realchendahuang/status/2124508785482072194)** — 作者整理了自己目前常用的技术栈，覆盖 React 全栈 Web、Oxc 前端工具链、Cloudflare 小工具、Go 高并发服务，以及自建数据库、跨平台桌面端和抓数脚本。  
   @realchendahuang · 2026-11-22
 - **[Antigravity 最新版保姆级实战手册](https://x.com/GeekCatX/status/2124116586105893068)** — 长文按最新版梳理 Google Antigravity 的安装汉化、模型省额度、/swarm 蜂群、视频反推和深度长文写作，并附上可复制的命令与提示词。  
@@ -671,8 +677,10 @@
 
 <a id="cat-5"></a>
 
-## Claude·ChatGPT 账号与订阅（35）
+## Claude·ChatGPT 账号与订阅（36）
 
+- **[Gemini 成品号源头渠道与比价站](https://x.com/aipgh6/status/2128048697397408037)** — 作者整理自用的 Gemini Pro、Ultra 与 Antigravity 成品号源头渠道，剔除常见同源分销套壳站，并给出全网比价站和多家批发/发卡站链接，提醒买前看清是只保首登还是保 30 天。  
+  @aipgh6 · 2026-12-02
 - **[黑五 $99.99 订一年 Gemini Pro 教程](https://x.com/alin_zone/status/2125546113268899938)** — 作者分享黑五低价订阅 Google AI Pro（Gemini Pro）的教程：先订 1.29 美元的 Plus 月付作跳板，再在升级页以 99.99 美元（原价 199.99 美元）开通一年 Pro，并附分步截图；提醒先删除旧的 Jio 渠道 Google One 订阅，且次年会按原价自动续费。  
   @alin_zone · 2026-11-25
 - **[黑五建议只买 Gemini 学生认证和住宅 IP](https://x.com/ohouhou717/status/2124760107141509596)** — 作者建议黑五只买两样：约 30 元/月、可管四年的 Gemini 学生认证，以及用来养高账号权重的干净住宅 IP，并附上渠道链接。  
