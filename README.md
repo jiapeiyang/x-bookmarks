@@ -2,7 +2,7 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **388** 条书签 · 最后更新：2026-12-06 09:19（北京时间）
+共 **392** 条书签 · 最后更新：2026-12-07 09:17（北京时间）
 
 ## 目录
 
@@ -11,10 +11,10 @@
 - [翻墙 / VPS / 网络节点](#cat-2) — 61 条
 - [AI 编程与开发工具](#cat-3) — 53 条
 - [Grok Bot 玩法](#cat-4) — 38 条
-- [Claude·ChatGPT 账号与订阅](#cat-5) — 36 条
-- [娱乐与其他](#cat-6) — 14 条
-- [学习教育与思维](#cat-7) — 11 条
-- [银行卡与支付](#cat-8) — 10 条
+- [Claude·ChatGPT 账号与订阅](#cat-5) — 37 条
+- [娱乐与其他](#cat-6) — 15 条
+- [银行卡与支付](#cat-7) — 12 条
+- [学习教育与思维](#cat-8) — 11 条
 
 <a id="cat-0"></a>
 
@@ -677,8 +677,10 @@
 
 <a id="cat-5"></a>
 
-## Claude·ChatGPT 账号与订阅（36）
+## Claude·ChatGPT 账号与订阅（37）
 
+- **[Claude 美区手搓成品号，7天封号全额退款](https://x.com/kevinsims3087/status/2129464354319839343)** — 作者出售美区 Claude 纯手搓成品号，承诺 7 天内封号全额退款，并附上个人站台链接。  
+  @kevinsims3087 · 2026-12-06
 - **[Gemini 成品号源头渠道与比价站](https://x.com/aipgh6/status/2128048697397408037)** — 作者整理自用的 Gemini Pro、Ultra 与 Antigravity 成品号源头渠道，剔除常见同源分销套壳站，并给出全网比价站和多家批发/发卡站链接，提醒买前看清是只保首登还是保 30 天。  
   @aipgh6 · 2026-12-02
 - **[黑五 $99.99 订一年 Gemini Pro 教程](https://x.com/alin_zone/status/2125546113268899938)** — 作者分享黑五低价订阅 Google AI Pro（Gemini Pro）的教程：先订 1.29 美元的 Plus 月付作跳板，再在升级页以 99.99 美元（原价 199.99 美元）开通一年 Pro，并附分步截图；提醒先删除旧的 Jio 渠道 Google One 订阅，且次年会按原价自动续费。  
@@ -754,8 +756,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（14）
+## 娱乐与其他（15）
 
+- **[黄仁勋国会听证会值得一看](https://x.com/ChrisSlacker/status/2129100812341416299)** — 作者认为想了解黄仁勋不能只看发布会，建议周末观看这场三个多小时的国会听证会，现场交锋比精心准备的演讲更能看出临场表现。  
+  @ChrisSlacker · 2026-12-05
 - **[黄仁勋听证会精彩片段](https://x.com/TTGGtuv/status/2128744361932517665)** — 作者分享黄仁勋出席美国国会听证会中一段约两分钟的精彩视频。  
   @TTGGtuv · 2026-12-04
 - **[黄仁勋答国会议员完整精华版](https://x.com/giantcutie666/status/2128665630236618803)** — 作者觉得网上流传的黄仁勋答美国国会议员片段像在和杠精吵架，于是分享了一段完整精华版视频，并说看完会发现议员表现确实很差。  
@@ -787,6 +791,35 @@
 
 <a id="cat-7"></a>
 
+## 银行卡与支付（12）
+
+- **[用 Apple Store 和 Apple Pay 买美区礼品卡](https://x.com/xiangning0/status/2129380552612483086)** — 作者称支付宝 Pockyt shop 等渠道已断货，分享自己用一年多的方法：用苹果手机和多币种卡通过国区 Apple Store 切换到美国商店，用 Apple Pay 购买礼品卡后到美区 App Store 兑换。  
+  @xiangning0 · 2026-12-06
+- **[美区 Apple 礼品卡充值指南与停发提醒](https://x.com/kayshen_xu/status/2129171683340849275)** — 作者刚在美区充了 200 美元礼品卡，称客服告知苹果正调整全球礼品卡业务并已暂停生成新卡，同时用 10 张图拆解美区充值流程并附上 AI 催单话术。  
+  @kayshen_xu · 2026-12-05
+- **[App Store「购买未完成」交易审核](https://x.com/suversal/status/2124492598861779351)** — 订阅时一直提示购买未完成，多半是触发了苹果支付风控。作者给出到 Apple 官网提交交易审核的步骤，并说明官方提示最多 72 小时完成审核。  
+  @suversal · 2026-11-22
+- **[Infini Lite 虚拟卡申请与 Claude 付款](https://x.com/Pluvio9yte/status/2123030650559299611)** — 作者分享 Infini Lite 虚拟卡申请步骤，并称自己用护照完成 KYC 后，用这张卡订阅 Claude Max 时秒过且未封号。  
+  @Pluvio9yte · 2026-11-18
+- **[从买Claude到云居民](https://x.com/qwerty__cs/status/2111704218608472143)** — 作者回顾为订阅AI学会U卡、港卡、美卡、PayPal等海外金融工具的历程。  
+  @qwerty__cs · 2026-10-18
+- **[Starryblu六边形战士卡](https://x.com/mjjwiki/status/2110377155716849846)** — 介绍兼具 Wise、港卡、U 卡优点的 Starryblu，可免费换汇、资金回国和订阅海外 AI。  
+  @mjjwiki · 2026-10-14
+- **[免费领众安黑卡](https://x.com/wk95_free/status/2109914060242493571)** — 免费申请众安实体黑卡，填国内地址4天寄到。  
+  @wk95_free · 2026-10-13
+- **[众安5元拿实体卡](https://x.com/wk95_free/status/2108368674486894608)** — 闲鱼拼团成为众安V2用户即可低价/免费领取实体卡。  
+  @wk95_free · 2026-10-09
+- **[Gate U卡与加密货币入门](https://x.com/SwordXyj/status/2108134202457706990)** — 带新手开通Gate Card U卡、C2C换U和理解链上交易。  
+  @SwordXyj · 2026-10-08
+- **[美区PayPal注册教程](https://x.com/xmglab/status/2107776021038764484)** — 注册美区PayPal用于美区Apple Store订阅。  
+  @xmglab · 2026-10-07
+- **[Bybit台湾U卡开卡教程](https://x.com/daitu0822/status/2102674335559520697)** — Bybit Card台湾卡开通教程，可绑支付宝微信ApplePay并订阅ChatGPT。  
+  @daitu0822 · 2026-09-23
+- **[Wise收港币与X分成](https://x.com/fly3nn/status/2101923625196806433)** — 大陆用户开通Wise港币收款需先入约200港币的说明。  
+  @fly3nn · 2026-09-21
+
+<a id="cat-8"></a>
+
 ## 学习教育与思维（11）
 
 - **[Claude 每天在用的 10 条提示词](https://x.com/0xluffy_eth/status/2118859229218189483)** — 作者分享使用 Claude 三年沉淀下来、几乎每天都在用的 10 条提示词，用来提升日常效率。  
@@ -811,31 +844,6 @@
   @knowledgefxg · 2026-09-15
 - **[万字长文：Hugging Face 从入门到精通](https://x.com/miles_mazy/status/2094730635932053664)** — Miles Ma 系统讲解 Hugging Face 平台的模型、数据集与使用方法。  
   @miles_mazy · 2026-09-01
-
-<a id="cat-8"></a>
-
-## 银行卡与支付（10）
-
-- **[App Store「购买未完成」交易审核](https://x.com/suversal/status/2124492598861779351)** — 订阅时一直提示购买未完成，多半是触发了苹果支付风控。作者给出到 Apple 官网提交交易审核的步骤，并说明官方提示最多 72 小时完成审核。  
-  @suversal · 2026-11-22
-- **[Infini Lite 虚拟卡申请与 Claude 付款](https://x.com/Pluvio9yte/status/2123030650559299611)** — 作者分享 Infini Lite 虚拟卡申请步骤，并称自己用护照完成 KYC 后，用这张卡订阅 Claude Max 时秒过且未封号。  
-  @Pluvio9yte · 2026-11-18
-- **[从买Claude到云居民](https://x.com/qwerty__cs/status/2111704218608472143)** — 作者回顾为订阅AI学会U卡、港卡、美卡、PayPal等海外金融工具的历程。  
-  @qwerty__cs · 2026-10-18
-- **[Starryblu六边形战士卡](https://x.com/mjjwiki/status/2110377155716849846)** — 介绍兼具 Wise、港卡、U 卡优点的 Starryblu，可免费换汇、资金回国和订阅海外 AI。  
-  @mjjwiki · 2026-10-14
-- **[免费领众安黑卡](https://x.com/wk95_free/status/2109914060242493571)** — 免费申请众安实体黑卡，填国内地址4天寄到。  
-  @wk95_free · 2026-10-13
-- **[众安5元拿实体卡](https://x.com/wk95_free/status/2108368674486894608)** — 闲鱼拼团成为众安V2用户即可低价/免费领取实体卡。  
-  @wk95_free · 2026-10-09
-- **[Gate U卡与加密货币入门](https://x.com/SwordXyj/status/2108134202457706990)** — 带新手开通Gate Card U卡、C2C换U和理解链上交易。  
-  @SwordXyj · 2026-10-08
-- **[美区PayPal注册教程](https://x.com/xmglab/status/2107776021038764484)** — 注册美区PayPal用于美区Apple Store订阅。  
-  @xmglab · 2026-10-07
-- **[Bybit台湾U卡开卡教程](https://x.com/daitu0822/status/2102674335559520697)** — Bybit Card台湾卡开通教程，可绑支付宝微信ApplePay并订阅ChatGPT。  
-  @daitu0822 · 2026-09-23
-- **[Wise收港币与X分成](https://x.com/fly3nn/status/2101923625196806433)** — 大陆用户开通Wise港币收款需先入约200港币的说明。  
-  @fly3nn · 2026-09-21
 
 ## 如何更新
 
