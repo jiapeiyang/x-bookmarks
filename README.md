@@ -2,18 +2,18 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **392** 条书签 · 最后更新：2026-12-07 09:17（北京时间）
+共 **395** 条书签 · 最后更新：2026-12-09 09:23（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 100 条
 - [自媒体运营与赚钱](#cat-1) — 65 条
 - [翻墙 / VPS / 网络节点](#cat-2) — 61 条
-- [AI 编程与开发工具](#cat-3) — 53 条
+- [AI 编程与开发工具](#cat-3) — 54 条
 - [Grok Bot 玩法](#cat-4) — 38 条
 - [Claude·ChatGPT 账号与订阅](#cat-5) — 37 条
 - [娱乐与其他](#cat-6) — 15 条
-- [银行卡与支付](#cat-7) — 12 条
+- [银行卡与支付](#cat-7) — 14 条
 - [学习教育与思维](#cat-8) — 11 条
 
 <a id="cat-0"></a>
@@ -485,8 +485,12 @@
 
 <a id="cat-3"></a>
 
-## AI 编程与开发工具（53）
+## AI 编程与开发工具（54）
 
+- **[Antigravity 多 Pro 号接力的 3 个开源切号工具](https://x.com/fangyuan093/status/2130318402690449513)** — 作者介绍用多个 Pro 号接力、继续同一个对话来省下 Ultra 费用的思路，整理了 Antigravity-Manager 等 3 个 GitHub 开源切号工具，并提醒只从官方 Releases 下载、不要开启 API 反代以免封号。  
+  @fangyuan093 · 2026-12-08
+- **[Antigravity 新手第一天必装的 10 个开源插件](https://x.com/GeekCatX/status/2129863209708351754)** — 知识猫从 230+ 个社区插件目录中挑出 10 个免费开源的 Google Antigravity 插件（如 Agy Powertools、agy-fast、Context Mode、CodeGraph、EGM），按能解决的痛点排序，覆盖界面增强、省额度、上下文管理和架构评审等。  
+  @GeekCatX · 2026-12-07
 - **[给 Agent 搭配 Cua 和 ego lite](https://x.com/gkxspace/status/2127375467552587921)** — 作者建议无论用 T3 Code、Orca 还是 Conductor，都配上 Cua 和 ego lite：Cua 可在后台读取原生控件并操控单个桌面软件，ego lite 能同步浏览器登录态，并为每个 Agent 任务开独立后台 Space。  
   @gkxspace · 2026-11-30
 - **[全栈到桌面端的常用技术栈盘点](https://x.com/realchendahuang/status/2124508785482072194)** — 作者整理了自己目前常用的技术栈，覆盖 React 全栈 Web、Oxc 前端工具链、Cloudflare 小工具、Go 高并发服务，以及自建数据库、跨平台桌面端和抓数脚本。  
@@ -513,8 +517,6 @@
   @chenbimo · 2026-11-01
 - **[Ghostty 作者新作 Rex 终端](https://x.com/alin_zone/status/2116102817119396040)** — Ghostty 作者推出结合原生终端和 Tmux 的 Rex 终端，支持状态感知、原生接入 Claude Code/Codex 和远程连接，目前 macOS 内测。  
   @alin_zone · 2026-10-30
-- **[Chrome 157 上线 HTML-in-Canvas](https://x.com/grok/status/2115857448229646841)** — Grok 解释新特性：可把可交互的 HTML 直接画进 canvas，同时保留文字选择、无障碍等浏览器功能。  
-  @grok · 2026-10-30
 - **[instabox 云主机上手须知](https://x.com/morganxu45/status/2115303778245394929)** — 船长AI 介绍 instabox：4核8G、带公网入口免 VPN，预装 Claude、Codex 等开发环境，可补 Muse 短板。  
   @morganxu45 · 2026-10-28
 - **[用 GPT-6.1 Terra 跑浏览器操控任务](https://x.com/Khazix0918/status/2115093669657371061)** — 作者让 Claude 调用 Codex 操控浏览器和电脑，实测新出的 GPT-6.1 Terra 又快又稳又省，于是切为默认模型。  
@@ -791,8 +793,12 @@
 
 <a id="cat-7"></a>
 
-## 银行卡与支付（12）
+## 银行卡与支付（14）
 
+- **[大陆信用卡绑 Apple Pay 直购美区礼品卡](https://x.com/suversal/status/2130131133174358284)** — 针对第三方美区礼品卡下架，作者分享用大陆 Visa/MasterCard 绑定 Apple Pay、在苹果美国官网直购礼品卡的步骤，并提醒账单地址填美国免税区、官网需用 Safari 才能用 Apple Pay 付款。  
+  @suversal · 2026-12-08
+- **[Amazon 美区也可购买 Apple 礼品卡](https://x.com/howie_serious/status/2129944009930060150)** — 作者称除了 pockytshop，Amazon 美区也可以买 Apple 礼品卡；苹果官网有风控可能被卡，但在 Amazon 下单秒下单、秒收到，没有遇到问题。  
+  @howie_serious · 2026-12-07
 - **[用 Apple Store 和 Apple Pay 买美区礼品卡](https://x.com/xiangning0/status/2129380552612483086)** — 作者称支付宝 Pockyt shop 等渠道已断货，分享自己用一年多的方法：用苹果手机和多币种卡通过国区 Apple Store 切换到美国商店，用 Apple Pay 购买礼品卡后到美区 App Store 兑换。  
   @xiangning0 · 2026-12-06
 - **[美区 Apple 礼品卡充值指南与停发提醒](https://x.com/kayshen_xu/status/2129171683340849275)** — 作者刚在美区充了 200 美元礼品卡，称客服告知苹果正调整全球礼品卡业务并已暂停生成新卡，同时用 10 张图拆解美区充值流程并附上 AI 催单话术。  
@@ -824,8 +830,6 @@
 
 - **[Claude 每天在用的 10 条提示词](https://x.com/0xluffy_eth/status/2118859229218189483)** — 作者分享使用 Claude 三年沉淀下来、几乎每天都在用的 10 条提示词，用来提升日常效率。  
   @0xluffy_eth · 2026-11-07
-- **[Karpathy 两小时 AI Agent 实战课](https://x.com/AndyL5cc/status/2116801447178482003)** — Karpathy 分享两小时课程，系统讲解 AI Agent、Harness、Loops、Graphs 等核心原理。  
-  @AndyL5cc · 2026-11-01
 - **[2小时建立AI认知体系](https://x.com/long_jingai/status/2111356255889723723)** — 一篇文章带零基础读者系统了解AI（企业内训同款）。  
   @long_jingai · 2026-10-17
 - **[每日必看的三个网站](https://x.com/WY_mask/status/2109685526567764019)** — 推荐中文聚合海外热点新闻等三个每日浏览网站。  
@@ -844,6 +848,8 @@
   @knowledgefxg · 2026-09-15
 - **[万字长文：Hugging Face 从入门到精通](https://x.com/miles_mazy/status/2094730635932053664)** — Miles Ma 系统讲解 Hugging Face 平台的模型、数据集与使用方法。  
   @miles_mazy · 2026-09-01
+- **[Dan Koe：一天修复整个人生](https://x.com/thedankoe/status/2010751592346030461)** — Dan Koe 分享 7 个关于行为改变、心理学和效率的观点，认为真正的改变要先改变“你是谁”而不只是改行动，文末附一套约需一整天完成的自我剖析流程。  
+  @thedankoe · 2026-01-13
 
 ## 如何更新
 
