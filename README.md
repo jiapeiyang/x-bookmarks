@@ -2,7 +2,7 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **395** 条书签 · 最后更新：2026-12-09 09:23（北京时间）
+共 **395** 条书签 · 最后更新：2026-12-10 09:25（北京时间）
 
 ## 目录
 
@@ -12,8 +12,8 @@
 - [AI 编程与开发工具](#cat-3) — 54 条
 - [Grok Bot 玩法](#cat-4) — 38 条
 - [Claude·ChatGPT 账号与订阅](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 15 条
-- [银行卡与支付](#cat-7) — 14 条
+- [银行卡与支付](#cat-6) — 15 条
+- [娱乐与其他](#cat-7) — 14 条
 - [学习教育与思维](#cat-8) — 11 条
 
 <a id="cat-0"></a>
@@ -758,43 +758,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（15）
+## 银行卡与支付（15）
 
-- **[黄仁勋国会听证会值得一看](https://x.com/ChrisSlacker/status/2129100812341416299)** — 作者认为想了解黄仁勋不能只看发布会，建议周末观看这场三个多小时的国会听证会，现场交锋比精心准备的演讲更能看出临场表现。  
-  @ChrisSlacker · 2026-12-05
-- **[黄仁勋听证会精彩片段](https://x.com/TTGGtuv/status/2128744361932517665)** — 作者分享黄仁勋出席美国国会听证会中一段约两分钟的精彩视频。  
-  @TTGGtuv · 2026-12-04
-- **[黄仁勋答国会议员完整精华版](https://x.com/giantcutie666/status/2128665630236618803)** — 作者觉得网上流传的黄仁勋答美国国会议员片段像在和杠精吵架，于是分享了一段完整精华版视频，并说看完会发现议员表现确实很差。  
-  @giantcutie666 · 2026-12-04
-- **[购买的Gmail邮箱质量吐槽](https://x.com/zstmfhy/status/2116730053388349459)** — 作者买了30个Gmail邮箱，抽查5个全有问题，求稳定的购买渠道。  
-  @zstmfhy · 2026-11-01
-- **[免手机验证注册Gmail技巧](https://x.com/Pluvio9yte/status/2116382365404852227)** — 通过手机版Gmail的“添加其他账号—创建账号”注册Gmail，可绕过手机号验证。  
-  @Pluvio9yte · 2026-10-31
-- **[召唤 Grok 解读的回复](https://x.com/AndyL5cc/status/2115857306143576458)** — 一条只 @ 了 leecooper616 和 Grok 的回复帖，用于召唤 Grok 解释原帖内容。  
-  @AndyL5cc · 2026-10-30
-- **[好玩的创意视频](https://x.com/GeekCatX/status/2114967064784109917)** — 作者转发一段很会玩的创意作品视频，感叹制作者的巧思。  
-  @GeekCatX · 2026-10-27
-- **[百年欧美女性妆容与发型](https://x.com/LC666888999/status/2114344033002909977)** — 一分钟视频带你看遍百年来欧美女性的妆容和发型变化。  
-  @LC666888999 · 2026-10-25
-- **[frvky.online 网站分享](https://x.com/Frvkyy/status/2114042099435811096)** — 分享网站 frvky.online，引用 zarazhangrui 的一条帖子。  
-  @Frvkyy · 2026-10-25
-- **[iPhone 美区/国区 Apple ID 切换方案汇总](https://x.com/zstmfhy/status/2114010606831567277)** — 整理四种多区 Apple ID 用法，作者最终选择 iCloud 用国区、App Store 常驻美区。  
-  @zstmfhy · 2026-10-24
-- **[免费4C4G我的世界服务器](https://x.com/yedabinbinah/status/2112114280367583461)** — MCServerHost提供免费4核4G的Minecraft游戏服务器。  
-  @yedabinbinah · 2026-10-19
-- **[好看短剧推荐清单](https://x.com/fhwofjow51260/status/2109984587405533386)** — 推荐《持械入宋》《洪武苟长生》等多部穿越类短剧。  
-  @fhwofjow51260 · 2026-10-13
-- **[AI短剧《持械入宋》](https://x.com/HanPaoao/status/2109955505678623154)** — 作者推荐800集AI短剧《持械入宋》，感叹AI将取代明星。  
-  @HanPaoao · 2026-10-13
-- **[各平台视频下载网站](https://x.com/xupaopaogm/status/2106036491050975361)** — X、抖音、TikTok、小红书、B站视频下载工具。  
-  @xupaopaogm · 2026-10-02
-- **[iPhone 多区 Apple ID 同时更新下载的小技巧](https://x.com/xiangxiang103/status/2070562452492968236)** — 通过备忘录添加外区 iCloud 账户并信任设备，免切换账号即可更新多区 App。  
-  @xiangxiang103 · 2026-06-27
-
-<a id="cat-7"></a>
-
-## 银行卡与支付（14）
-
+- **[苹果美国官网用国内信用卡直购美区礼品卡](https://x.com/qiangdzrt/status/2130591633616064658)** — 支付宝上的美区 Apple 礼品卡缺货后，Will 实测在苹果美国官网以游客身份、用国内信用卡购买电子礼品卡并成功收到；第一次填美国免税州账单地址被拒，改成与银行卡一致的国内地址后付款通过。  
+  @qiangdzrt · 2026-12-09
 - **[大陆信用卡绑 Apple Pay 直购美区礼品卡](https://x.com/suversal/status/2130131133174358284)** — 针对第三方美区礼品卡下架，作者分享用大陆 Visa/MasterCard 绑定 Apple Pay、在苹果美国官网直购礼品卡的步骤，并提醒账单地址填美国免税区、官网需用 Safari 才能用 Apple Pay 付款。  
   @suversal · 2026-12-08
 - **[Amazon 美区也可购买 Apple 礼品卡](https://x.com/howie_serious/status/2129944009930060150)** — 作者称除了 pockytshop，Amazon 美区也可以买 Apple 礼品卡；苹果官网有风控可能被卡，但在 Amazon 下单秒下单、秒收到，没有遇到问题。  
@@ -823,6 +790,39 @@
   @daitu0822 · 2026-09-23
 - **[Wise收港币与X分成](https://x.com/fly3nn/status/2101923625196806433)** — 大陆用户开通Wise港币收款需先入约200港币的说明。  
   @fly3nn · 2026-09-21
+
+<a id="cat-7"></a>
+
+## 娱乐与其他（14）
+
+- **[黄仁勋国会听证会值得一看](https://x.com/ChrisSlacker/status/2129100812341416299)** — 作者认为想了解黄仁勋不能只看发布会，建议周末观看这场三个多小时的国会听证会，现场交锋比精心准备的演讲更能看出临场表现。  
+  @ChrisSlacker · 2026-12-05
+- **[黄仁勋听证会精彩片段](https://x.com/TTGGtuv/status/2128744361932517665)** — 作者分享黄仁勋出席美国国会听证会中一段约两分钟的精彩视频。  
+  @TTGGtuv · 2026-12-04
+- **[黄仁勋答国会议员完整精华版](https://x.com/giantcutie666/status/2128665630236618803)** — 作者觉得网上流传的黄仁勋答美国国会议员片段像在和杠精吵架，于是分享了一段完整精华版视频，并说看完会发现议员表现确实很差。  
+  @giantcutie666 · 2026-12-04
+- **[购买的Gmail邮箱质量吐槽](https://x.com/zstmfhy/status/2116730053388349459)** — 作者买了30个Gmail邮箱，抽查5个全有问题，求稳定的购买渠道。  
+  @zstmfhy · 2026-11-01
+- **[免手机验证注册Gmail技巧](https://x.com/Pluvio9yte/status/2116382365404852227)** — 通过手机版Gmail的“添加其他账号—创建账号”注册Gmail，可绕过手机号验证。  
+  @Pluvio9yte · 2026-10-31
+- **[召唤 Grok 解读的回复](https://x.com/AndyL5cc/status/2115857306143576458)** — 一条只 @ 了 leecooper616 和 Grok 的回复帖，用于召唤 Grok 解释原帖内容。  
+  @AndyL5cc · 2026-10-30
+- **[好玩的创意视频](https://x.com/GeekCatX/status/2114967064784109917)** — 作者转发一段很会玩的创意作品视频，感叹制作者的巧思。  
+  @GeekCatX · 2026-10-27
+- **[百年欧美女性妆容与发型](https://x.com/LC666888999/status/2114344033002909977)** — 一分钟视频带你看遍百年来欧美女性的妆容和发型变化。  
+  @LC666888999 · 2026-10-25
+- **[frvky.online 网站分享](https://x.com/Frvkyy/status/2114042099435811096)** — 分享网站 frvky.online，引用 zarazhangrui 的一条帖子。  
+  @Frvkyy · 2026-10-25
+- **[iPhone 美区/国区 Apple ID 切换方案汇总](https://x.com/zstmfhy/status/2114010606831567277)** — 整理四种多区 Apple ID 用法，作者最终选择 iCloud 用国区、App Store 常驻美区。  
+  @zstmfhy · 2026-10-24
+- **[免费4C4G我的世界服务器](https://x.com/yedabinbinah/status/2112114280367583461)** — MCServerHost提供免费4核4G的Minecraft游戏服务器。  
+  @yedabinbinah · 2026-10-19
+- **[好看短剧推荐清单](https://x.com/fhwofjow51260/status/2109984587405533386)** — 推荐《持械入宋》《洪武苟长生》等多部穿越类短剧。  
+  @fhwofjow51260 · 2026-10-13
+- **[AI短剧《持械入宋》](https://x.com/HanPaoao/status/2109955505678623154)** — 作者推荐800集AI短剧《持械入宋》，感叹AI将取代明星。  
+  @HanPaoao · 2026-10-13
+- **[iPhone 多区 Apple ID 同时更新下载的小技巧](https://x.com/xiangxiang103/status/2070562452492968236)** — 通过备忘录添加外区 iCloud 账户并信任设备，免切换账号即可更新多区 App。  
+  @xiangxiang103 · 2026-06-27
 
 <a id="cat-8"></a>
 
