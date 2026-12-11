@@ -2,14 +2,14 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **395** 条书签 · 最后更新：2026-12-10 09:25（北京时间）
+共 **397** 条书签 · 最后更新：2026-12-11 09:18（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 100 条
 - [自媒体运营与赚钱](#cat-1) — 65 条
 - [翻墙 / VPS / 网络节点](#cat-2) — 61 条
-- [AI 编程与开发工具](#cat-3) — 54 条
+- [AI 编程与开发工具](#cat-3) — 56 条
 - [Grok Bot 玩法](#cat-4) — 38 条
 - [Claude·ChatGPT 账号与订阅](#cat-5) — 37 条
 - [银行卡与支付](#cat-6) — 15 条
@@ -485,10 +485,14 @@
 
 <a id="cat-3"></a>
 
-## AI 编程与开发工具（54）
+## AI 编程与开发工具（56）
 
+- **[Orca Bot + Gemini 4 Neon 的 4 个提效技巧](https://x.com/Jackywxsz/status/2130969786704330981)** — Jacky 用 6 分钟实战视频拆解 Orca Bot 搭配 Gemini 4 Neon 的用法：按大领域拆 Bot 而不建派活主控、跨 Bot 用 @ 协作交接、把复用已登录浏览器和防谄媚等规矩写进全局规则，并按任务轻重切换 Gemini 4 模型。  
+  @Jackywxsz · 2026-12-10
 - **[Antigravity 多 Pro 号接力的 3 个开源切号工具](https://x.com/fangyuan093/status/2130318402690449513)** — 作者介绍用多个 Pro 号接力、继续同一个对话来省下 Ultra 费用的思路，整理了 Antigravity-Manager 等 3 个 GitHub 开源切号工具，并提醒只从官方 Releases 下载、不要开启 API 反代以免封号。  
   @fangyuan093 · 2026-12-08
+- **[碎片化编程：坐在电脑前写代码的时代正在结束](https://x.com/tongfeifan/status/2130206327775629391)** — Feifan 讲述用 Mira 的多个 Agent 在通勤等碎片时间用手机派活、拍板合并 PR 的「碎片化编程」，复盘为多 Agent 消息洪流重做 AI 收件箱的三次迭代，以及按职责给不同 Bot 分层配模型和用代码锁死底线的经验。  
+  @tongfeifan · 2026-12-08
 - **[Antigravity 新手第一天必装的 10 个开源插件](https://x.com/GeekCatX/status/2129863209708351754)** — 知识猫从 230+ 个社区插件目录中挑出 10 个免费开源的 Google Antigravity 插件（如 Agy Powertools、agy-fast、Context Mode、CodeGraph、EGM），按能解决的痛点排序，覆盖界面增强、省额度、上下文管理和架构评审等。  
   @GeekCatX · 2026-12-07
 - **[给 Agent 搭配 Cua 和 ego lite](https://x.com/gkxspace/status/2127375467552587921)** — 作者建议无论用 T3 Code、Orca 还是 Conductor，都配上 Cua 和 ego lite：Cua 可在后台读取原生控件并操控单个桌面软件，ego lite 能同步浏览器登录态，并为每个 Agent 任务开独立后台 Space。  
