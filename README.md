@@ -2,24 +2,26 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **404** 条书签 · 最后更新：2026-12-14 09:23（北京时间）
+共 **408** 条书签 · 最后更新：2026-12-15 09:20（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 103 条
 - [自媒体运营与赚钱](#cat-1) — 69 条
-- [翻墙 / VPS / 网络节点](#cat-2) — 60 条
-- [AI 编程与开发工具](#cat-3) — 56 条
-- [Grok Bot 玩法](#cat-4) — 38 条
-- [Claude·ChatGPT 账号与订阅](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 15 条
-- [银行卡与支付](#cat-7) — 15 条
-- [学习教育与思维](#cat-8) — 11 条
+- [翻墙 / VPS / 网络节点](#cat-2) — 58 条
+- [AI 编程与开发工具](#cat-3) — 57 条
+- [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
+- [Grok Bot 玩法](#cat-5) — 38 条
+- [娱乐与其他](#cat-6) — 16 条
+- [银行卡与支付](#cat-7) — 16 条
+- [学习教育与思维](#cat-8) — 13 条
 
 <a id="cat-0"></a>
 
 ## AI 创作（视频/游戏/3D）（103）
 
+- **[用 Astra 6.3 做可旋转 3D 水晶球互动圣诞贺卡（附提示词）](https://x.com/stark_nico99/status/2132092317960220950)** — Nicolechan 分享一段完整提示词，让 Astra 6.3 制作可送给朋友的互动圣诞贺卡网页：打开圣诞来信后进入可实时旋转的 Three.js 玻璃水晶球，球内有圣诞树、飘雪和四张照片挂件，支持金光翻牌查看照片和圣诞音乐。  
+  @stark_nico99 · 2026-12-13
 - **[GPT-6.3 Astra 33 分钟做出雨后日本小巷 Three.js 写实 3D 场景](https://x.com/norio/status/2132064425373016086)** — norio 分享 GPT-6.3 Astra (max) 用 33 分钟生成的 Three.js 写实 3D 场景：雨后黄昏的日本住宅街小巷，带 HDR 全局光照、湿路面反射和第一人称行走，并公开了完整提示词。  
   @norio · 2026-12-13
 - **[让 GPT-6.3 Astra 画面更像实拍的提示词](https://x.com/alin_zone/status/2131613273611247986)** — 阿蔺分享并优化了卡兹克的一段提示词：要求去掉电子游戏般的渲染感，让室内外场景看起来像真实拍摄，并用子 Agent 分段判断画面真假、说明原因，持续迭代重渲直到通过判断。  
@@ -188,8 +190,6 @@
   @0xlangeai · 2026-09-25
 - **[YouTube火柴人视频搞钱流水线](https://x.com/CrazyKaomei/status/2102311241046008268)** — 开源火柴人视频Skill，含爆款文案结构与豆包成片全流程。  
   @CrazyKaomei · 2026-09-22
-- **[AI游戏20天赚23000元](https://x.com/XiaohuiAI666/status/2102236448175128643)** — 作者用AI做游戏发布20天的收入复盘。  
-  @XiaohuiAI666 · 2026-09-22
 - **[GPT-6做3D小岛Tidehaven](https://x.com/vib3coded/status/2100752564832616652)** — 用GPT-6 Astra+Three.js做交互式3D场景（英文）。  
   @vib3coded · 2026-09-18
 - **[人人做游戏](https://x.com/berryxia/status/2100646925007737292)** — AI生成类塞尔达矿车游戏的演示。  
@@ -372,7 +372,7 @@
 
 <a id="cat-2"></a>
 
-## 翻墙 / VPS / 网络节点（60）
+## 翻墙 / VPS / 网络节点（58）
 
 - **[请教 DMIT＋美国静态 ISP 方案是否靠谱](https://x.com/JustLikeBit/status/2125149682116579355)** — 作者分享一套约 15 美元/月的方案：用 DMIT 洛杉矶 VPS 作前置、CliProxy 美国静态 ISP 作落地，让 Claude 和 X 看到固定家宽 IP，并询问这样用是否靠谱。  
   @JustLikeBit · 2026-11-24
@@ -422,12 +422,8 @@
   @0xjackkk · 2026-10-23
 - **[3 个 GitHub VPS 测评神器](https://x.com/0xjackkk/status/2113422170957459661)** — 推荐融合怪 ECS、NodeQuality、YABS 三个 VPS 测评脚本，买完小鸡先测 IP 质量、回程和速度。  
   @0xjackkk · 2026-10-23
-- **[VMISS洛杉矶三网TRI放货预告](https://x.com/vpsing_de/status/2112584484277375231)** — VMISS将放出洛杉矶最便宜的三网优化TRI机器。  
-  @vpsing_de · 2026-10-21
 - **[黑五VPS重点商家清单](https://x.com/0xjackkk/status/2112459283740926175)** — 整理VMISS、绿云、RackNerd等5家黑五重点蹲守的VPS商家。  
   @0xjackkk · 2026-10-20
-- **[VMISS美西TRI放货](https://x.com/vpsing_de/status/2112423366267396146)** — VMISS放货美西最便宜三网优化TRI，官网被挤崩。  
-  @vpsing_de · 2026-10-20
 - **[免费备用VPN](https://x.com/yedabinbinah/status/2112177453187948877)** — 推荐一款有美国/日本/台湾节点的免费备用VPN。  
   @yedabinbinah · 2026-10-19
 - **[2026免费VPN/机场合集](https://x.com/hodu382759/status/2111845679496942039)** — 6款免费工具加5款付费备选的翻墙工具合集。  
@@ -497,8 +493,10 @@
 
 <a id="cat-3"></a>
 
-## AI 编程与开发工具（56）
+## AI 编程与开发工具（57）
 
+- **[让 Codex 学习 Anthropic 官方 Agent 工程技术并转成 Skills](https://x.com/goan999999/status/2132136165541069104)** — G哥分享让 Codex 系统学习 Anthropic 官方工程博客中 Agent 架构、多智能体、上下文工程、MCP、Skills、Harness 和评估等 16 个方向，并转化为可复用 Skills 的做法，附完整提示词，认为这样能明显增强 Codex 的工程能力。  
+  @goan999999 · 2026-12-13
 - **[Orca Bot + Gemini 4 Neon 的 4 个提效技巧](https://x.com/Jackywxsz/status/2130969786704330981)** — Jacky 用 6 分钟实战视频拆解 Orca Bot 搭配 Gemini 4 Neon 的用法：按大领域拆 Bot 而不建派活主控、跨 Bot 用 @ 协作交接、把复用已登录浏览器和防谄媚等规矩写进全局规则，并按任务轻重切换 Gemini 4 模型。  
   @Jackywxsz · 2026-12-10
 - **[Antigravity 多 Pro 号接力的 3 个开源切号工具](https://x.com/fangyuan093/status/2130318402690449513)** — 作者介绍用多个 Pro 号接力、继续同一个对话来省下 Ultra 费用的思路，整理了 Antigravity-Manager 等 3 个 GitHub 开源切号工具，并提醒只从官方 Releases 下载、不要开启 API 反代以免封号。  
@@ -614,6 +612,87 @@
 
 <a id="cat-4"></a>
 
+## Claude·ChatGPT 账号与订阅（38）
+
+- **[国人使用 Claude 终极方案：海外成品号 + 同地区云主机](https://x.com/app_sail/status/2132406034857931037)** — Asa 针对 Claude 最新严格封控，提出从注册到日常登录全程在海外、不引入中国元素的方案：使用欧美日韩等地区注册的 Claude 成品号，搭配同地区的 AWS 云主机，并附账号与云主机订阅的优惠码。  
+  @app_sail · 2026-12-14
+- **[Claude 美区手搓成品号，7天封号全额退款](https://x.com/kevinsims3087/status/2129464354319839343)** — 作者出售美区 Claude 纯手搓成品号，承诺 7 天内封号全额退款，并附上个人站台链接。  
+  @kevinsims3087 · 2026-12-06
+- **[Gemini 成品号源头渠道与比价站](https://x.com/aipgh6/status/2128048697397408037)** — 作者整理自用的 Gemini Pro、Ultra 与 Antigravity 成品号源头渠道，剔除常见同源分销套壳站，并给出全网比价站和多家批发/发卡站链接，提醒买前看清是只保首登还是保 30 天。  
+  @aipgh6 · 2026-12-02
+- **[黑五 $99.99 订一年 Gemini Pro 教程](https://x.com/alin_zone/status/2125546113268899938)** — 作者分享黑五低价订阅 Google AI Pro（Gemini Pro）的教程：先订 1.29 美元的 Plus 月付作跳板，再在升级页以 99.99 美元（原价 199.99 美元）开通一年 Pro，并附分步截图；提醒先删除旧的 Jio 渠道 Google One 订阅，且次年会按原价自动续费。  
+  @alin_zone · 2026-11-25
+- **[黑五建议只买 Gemini 学生认证和住宅 IP](https://x.com/ohouhou717/status/2124760107141509596)** — 作者建议黑五只买两样：约 30 元/月、可管四年的 Gemini 学生认证，以及用来养高账号权重的干净住宅 IP，并附上渠道链接。  
+  @ohouhou717 · 2026-11-23
+- **[全平台低价学生认证渠道](https://x.com/Hesiyu2001/status/2123818721521344907)** — 作者整理了仍有货的低价学生认证渠道，包括日区、美国认证、仅认证和成品号，并给出价格与购买链接。  
+  @Hesiyu2001 · 2026-11-21
+- **[Claude 订阅保姆级教程](https://x.com/yaohui12138/status/2123039274002153770)** — 作者称在多次封号和试错后，整理出一套相对稳健的 Claude 订阅教程，并配了视频。  
+  @yaohui12138 · 2026-11-18
+- **[Claude KYC 操作演示](https://x.com/soyes689/status/2122690965236588897)** — 作者发视频展示 Claude KYC 的操作，并感叹原来是这样做的。  
+  @soyes689 · 2026-11-17
+- **[Claude KYC 与门户验证代办](https://x.com/sankenainai/status/2121840599418683751)** — 作者新上架 Claude KYC 验证和门户验证代办，标价 KYC 100、门户验证 240，称不通过或封号可退款，并说接单两天全部通过、大约 30 分钟出结果。  
+  @sankenainai · 2026-11-15
+- **[查询 Claude 账号是否通过 KYC](https://x.com/feishutoday/status/2119456566365835464)** — 教你用浏览器访问接口，根据 status 字段判断 Claude 账号升级是否需要或已通过 KYC。  
+  @feishutoday · 2026-11-08
+- **[外区苹果内购被风控的解决办法](https://x.com/Delroy715/status/2119397799330766979)** — 8 步找到苹果真人客服并用英文模板申诉，实测开通土区 Google AI Ultra。  
+  @Delroy715 · 2026-11-08
+- **[Claude 注册与使用完整教程](https://x.com/demonyins/status/2119046297823150322)** — 整理从邮箱、家宽 VPS、网络环境到 Claude 注册、订阅支付，再到通过 Magpie 使用的完整流程，并分享四家亲测未弹 KYC 的家宽商家。  
+  @demonyins · 2026-11-07
+- **[Claude 0→1 稳定使用教程与防封指南](https://x.com/yaohui12138/status/2117439563367149830)** — 从干净美国节点、美区 Apple ID、手机注册到礼品卡订阅，详解 Claude 稳定使用和避坑经验。  
+  @yaohui12138 · 2026-11-03
+- **[Apple ID 订阅失败，礼品卡余额怎么用](https://x.com/bangbuilds/status/2117178580010676552)** — Apple ID 订阅一直提示购买未完成、无法订阅 Claude，求助礼品卡余额的使用或转移办法。  
+  @bangbuilds · 2026-11-02
+- **[AI会员业务五天营业额近8万](https://x.com/Leobai825/status/2116850776039387374)** — 作者晒AI会员充值业务五天营业额79854元，并称GPT明显落后Claude。  
+  @Leobai825 · 2026-11-01
+- **[学生认证副业两个月收官复盘](https://x.com/alleywu270684/status/2116530115178016838)** — 作者复盘两个月做GPT Plus学生认证副业，从手搓到脚本再到卖成品号，累计毛利约1.2万元。  
+  @alleywu270684 · 2026-10-31
+- **[6.99 美元拿下一年美国手机号并注册 Claude](https://x.com/zyan13145/status/2115160903348015306)** — 中国护照秒过 KYC，5 分钟开通一年美国手机号，顺手注册 Claude 和 Gmail 的截图教程。  
+  @zyan13145 · 2026-10-28
+- **[用 VPS + Magpie 降低 Claude 封号风险](https://x.com/vincemask/status/2113810654872424697)** — 把 Claude 账号绑定在美国 VPS 的 Magpie 上，本地 Claude Code 通过远程 Magpie 统一走 VPS 出口调用。  
+  @vincemask · 2026-10-24
+- **[Claude 注册跳过 KYC 的方法](https://x.com/aehyok/status/2113160491573068260)** — 先在 Claude 开发者平台注册并选「个人」，再登录 claude.ai，即可免 KYC 注册普号。  
+  @aehyok · 2026-10-22
+- **[长期稳定使用Claude订阅](https://x.com/tech_shrimp/status/2112406897743839324)** — 以Claude检测器为准，用干净独享海外IP等方法防止Claude封号的实操与原理。  
+  @tech_shrimp · 2026-10-20
+- **[美区礼品卡充值方式盘点](https://x.com/Lonely__MH/status/2110883671628460167)** — 汇总支付宝Pockyt、Apple官网、美区PayPal自动扣款等为美区账号充值以订阅Claude的方法。  
+  @Lonely__MH · 2026-10-16
+- **[防Claude封号资源](https://x.com/dashiAIxz/status/2109837664803586056)** — 分享Gmail账号购买等防止Claude封号的关键资源。  
+  @dashiAIxz · 2026-10-13
+- **[代理IP/接码/租号一站式网站](https://x.com/AI_Jasonyu/status/2109431835734183936)** — 一个集代理IP、接码、租号、eSIM的网站，可注册ChatGPT/Claude。  
+  @AI_Jasonyu · 2026-10-12
+- **[一个Google账号两个Claude](https://x.com/math_fournity/status/2108567461117510101)** — 利用Google备用邮箱地址注册两个Claude账号。  
+  @math_fournity · 2026-10-09
+- **[美区Apple账号注册教程](https://x.com/xmglab/status/2108533532721299705)** — 无需美国手机号3分钟注册美区Apple ID。  
+  @xmglab · 2026-10-09
+- **[Claude Code 7×24云主机](https://x.com/app_sail/status/2108523630900748335)** — 让Grok Bot注册Claude并搭配Orca+Tailscale建云端Claude Code。  
+  @app_sail · 2026-10-09
+- **[Claude封号申诉成功经验](https://x.com/goan999999/status/2108391098016239888)** — 朋友成功解封Claude的申诉表格填写方法。  
+  @goan999999 · 2026-10-09
+- **[让bot注册美区Apple ID模板](https://x.com/Chchenhao0129/status/2107850986530500820)** — 可直接复制给bot的美区Apple ID注册指令模板。  
+  @Chchenhao0129 · 2026-10-07
+- **[Claude解封申诉邮件模板](https://x.com/li9292/status/2107841995628548596)** — 分享成功解封的Claude申诉邮件原文。  
+  @li9292 · 2026-10-07
+- **[美区AppleID+PayPal订阅Claude](https://x.com/qwerty__cs/status/2107433178818551855)** — 无需礼品卡用美区Apple ID+PayPal内购Claude，可退款。  
+  @qwerty__cs · 2026-10-06
+- **[Grok Bot注册订阅Claude Code](https://x.com/KinGao476942/status/2106985933966832090)** — 用Grok Bot稳定注册并订阅Claude Code的新手指南。  
+  @KinGao476942 · 2026-10-05
+- **[Claude封号潮与应对](https://x.com/xiangxiang103/status/2105840597479383327)** — 国庆期间大量Claude封号，作者分析与建议。  
+  @xiangxiang103 · 2026-10-02
+- **[Claude账号申诉攻略](https://x.com/AISuperDomain/status/2105660384350744770)** — Claude被封后如何申诉。  
+  @AISuperDomain · 2026-10-01
+- **[GPT降智与封号原因](https://x.com/yanxi067/status/2100469616783102183)** — GPT变笨、账号被封原因与自查清单。  
+  @yanxi067 · 2026-09-17
+- **[官方订阅ChatGPT/Claude](https://x.com/suversal/status/2097245420397404529)** — 不找代充，自己官方订阅ChatGPT/Claude的方法。  
+  @suversal · 2026-09-08
+- **[招行万事达卡订阅 ChatGPT Plus 实操与避坑](https://x.com/yscai101/status/2094440632509177946)** — 用招商银行万事达卡订阅 ChatGPT Plus 的具体流程和常见坑。  
+  @yscai101 · 2026-08-31
+- **[7 块钱解锁 18 个月谷歌 Pro](https://x.com/CrazyKaomei/status/2093893997223923822)** — 低价开通 18 个月 Google AI Pro，无限 Nano Banana 生图和视频模型，附 Flow 速通攻略。  
+  @CrazyKaomei · 2026-08-30
+- **[美区Apple ID+PayPal+Starryblu订阅Claude](https://x.com/Lonely__MH/status/2093347789459906831)** — 介绍用美区Apple ID、美区PayPal搭配Starryblu卡内购订阅Claude，被封号也方便退款。  
+  @Lonely__MH · 2026-08-28
+
+<a id="cat-5"></a>
+
 ## Grok Bot 玩法（38）
 
 - **[微信聊天记录直通 Grok Bot 开源](https://x.com/cgnot996/status/2119298485803794467)** — 开源工具，可把微信里的聊天记录和文件一键转发给 Grok Bot，省去手动复制搬运。  
@@ -693,89 +772,12 @@
 - **[用 SSH 连上 Grok Bot 服务器保姆级教程](https://x.com/0xlangeai/status/2093192039051489662)** — 蓝哥AI 手把手教你通过 SSH 连接 Grok Bot 的云端服务器。  
   @0xlangeai · 2026-08-28
 
-<a id="cat-5"></a>
-
-## Claude·ChatGPT 账号与订阅（37）
-
-- **[Claude 美区手搓成品号，7天封号全额退款](https://x.com/kevinsims3087/status/2129464354319839343)** — 作者出售美区 Claude 纯手搓成品号，承诺 7 天内封号全额退款，并附上个人站台链接。  
-  @kevinsims3087 · 2026-12-06
-- **[Gemini 成品号源头渠道与比价站](https://x.com/aipgh6/status/2128048697397408037)** — 作者整理自用的 Gemini Pro、Ultra 与 Antigravity 成品号源头渠道，剔除常见同源分销套壳站，并给出全网比价站和多家批发/发卡站链接，提醒买前看清是只保首登还是保 30 天。  
-  @aipgh6 · 2026-12-02
-- **[黑五 $99.99 订一年 Gemini Pro 教程](https://x.com/alin_zone/status/2125546113268899938)** — 作者分享黑五低价订阅 Google AI Pro（Gemini Pro）的教程：先订 1.29 美元的 Plus 月付作跳板，再在升级页以 99.99 美元（原价 199.99 美元）开通一年 Pro，并附分步截图；提醒先删除旧的 Jio 渠道 Google One 订阅，且次年会按原价自动续费。  
-  @alin_zone · 2026-11-25
-- **[黑五建议只买 Gemini 学生认证和住宅 IP](https://x.com/ohouhou717/status/2124760107141509596)** — 作者建议黑五只买两样：约 30 元/月、可管四年的 Gemini 学生认证，以及用来养高账号权重的干净住宅 IP，并附上渠道链接。  
-  @ohouhou717 · 2026-11-23
-- **[全平台低价学生认证渠道](https://x.com/Hesiyu2001/status/2123818721521344907)** — 作者整理了仍有货的低价学生认证渠道，包括日区、美国认证、仅认证和成品号，并给出价格与购买链接。  
-  @Hesiyu2001 · 2026-11-21
-- **[Claude 订阅保姆级教程](https://x.com/yaohui12138/status/2123039274002153770)** — 作者称在多次封号和试错后，整理出一套相对稳健的 Claude 订阅教程，并配了视频。  
-  @yaohui12138 · 2026-11-18
-- **[Claude KYC 操作演示](https://x.com/soyes689/status/2122690965236588897)** — 作者发视频展示 Claude KYC 的操作，并感叹原来是这样做的。  
-  @soyes689 · 2026-11-17
-- **[Claude KYC 与门户验证代办](https://x.com/sankenainai/status/2121840599418683751)** — 作者新上架 Claude KYC 验证和门户验证代办，标价 KYC 100、门户验证 240，称不通过或封号可退款，并说接单两天全部通过、大约 30 分钟出结果。  
-  @sankenainai · 2026-11-15
-- **[查询 Claude 账号是否通过 KYC](https://x.com/feishutoday/status/2119456566365835464)** — 教你用浏览器访问接口，根据 status 字段判断 Claude 账号升级是否需要或已通过 KYC。  
-  @feishutoday · 2026-11-08
-- **[外区苹果内购被风控的解决办法](https://x.com/Delroy715/status/2119397799330766979)** — 8 步找到苹果真人客服并用英文模板申诉，实测开通土区 Google AI Ultra。  
-  @Delroy715 · 2026-11-08
-- **[Claude 注册与使用完整教程](https://x.com/demonyins/status/2119046297823150322)** — 整理从邮箱、家宽 VPS、网络环境到 Claude 注册、订阅支付，再到通过 Magpie 使用的完整流程，并分享四家亲测未弹 KYC 的家宽商家。  
-  @demonyins · 2026-11-07
-- **[Claude 0→1 稳定使用教程与防封指南](https://x.com/yaohui12138/status/2117439563367149830)** — 从干净美国节点、美区 Apple ID、手机注册到礼品卡订阅，详解 Claude 稳定使用和避坑经验。  
-  @yaohui12138 · 2026-11-03
-- **[Apple ID 订阅失败，礼品卡余额怎么用](https://x.com/bangbuilds/status/2117178580010676552)** — Apple ID 订阅一直提示购买未完成、无法订阅 Claude，求助礼品卡余额的使用或转移办法。  
-  @bangbuilds · 2026-11-02
-- **[AI会员业务五天营业额近8万](https://x.com/Leobai825/status/2116850776039387374)** — 作者晒AI会员充值业务五天营业额79854元，并称GPT明显落后Claude。  
-  @Leobai825 · 2026-11-01
-- **[学生认证副业两个月收官复盘](https://x.com/alleywu270684/status/2116530115178016838)** — 作者复盘两个月做GPT Plus学生认证副业，从手搓到脚本再到卖成品号，累计毛利约1.2万元。  
-  @alleywu270684 · 2026-10-31
-- **[6.99 美元拿下一年美国手机号并注册 Claude](https://x.com/zyan13145/status/2115160903348015306)** — 中国护照秒过 KYC，5 分钟开通一年美国手机号，顺手注册 Claude 和 Gmail 的截图教程。  
-  @zyan13145 · 2026-10-28
-- **[用 VPS + Magpie 降低 Claude 封号风险](https://x.com/vincemask/status/2113810654872424697)** — 把 Claude 账号绑定在美国 VPS 的 Magpie 上，本地 Claude Code 通过远程 Magpie 统一走 VPS 出口调用。  
-  @vincemask · 2026-10-24
-- **[Claude 注册跳过 KYC 的方法](https://x.com/aehyok/status/2113160491573068260)** — 先在 Claude 开发者平台注册并选「个人」，再登录 claude.ai，即可免 KYC 注册普号。  
-  @aehyok · 2026-10-22
-- **[长期稳定使用Claude订阅](https://x.com/tech_shrimp/status/2112406897743839324)** — 以Claude检测器为准，用干净独享海外IP等方法防止Claude封号的实操与原理。  
-  @tech_shrimp · 2026-10-20
-- **[美区礼品卡充值方式盘点](https://x.com/Lonely__MH/status/2110883671628460167)** — 汇总支付宝Pockyt、Apple官网、美区PayPal自动扣款等为美区账号充值以订阅Claude的方法。  
-  @Lonely__MH · 2026-10-16
-- **[防Claude封号资源](https://x.com/dashiAIxz/status/2109837664803586056)** — 分享Gmail账号购买等防止Claude封号的关键资源。  
-  @dashiAIxz · 2026-10-13
-- **[代理IP/接码/租号一站式网站](https://x.com/AI_Jasonyu/status/2109431835734183936)** — 一个集代理IP、接码、租号、eSIM的网站，可注册ChatGPT/Claude。  
-  @AI_Jasonyu · 2026-10-12
-- **[一个Google账号两个Claude](https://x.com/math_fournity/status/2108567461117510101)** — 利用Google备用邮箱地址注册两个Claude账号。  
-  @math_fournity · 2026-10-09
-- **[美区Apple账号注册教程](https://x.com/xmglab/status/2108533532721299705)** — 无需美国手机号3分钟注册美区Apple ID。  
-  @xmglab · 2026-10-09
-- **[Claude Code 7×24云主机](https://x.com/app_sail/status/2108523630900748335)** — 让Grok Bot注册Claude并搭配Orca+Tailscale建云端Claude Code。  
-  @app_sail · 2026-10-09
-- **[Claude封号申诉成功经验](https://x.com/goan999999/status/2108391098016239888)** — 朋友成功解封Claude的申诉表格填写方法。  
-  @goan999999 · 2026-10-09
-- **[让bot注册美区Apple ID模板](https://x.com/Chchenhao0129/status/2107850986530500820)** — 可直接复制给bot的美区Apple ID注册指令模板。  
-  @Chchenhao0129 · 2026-10-07
-- **[Claude解封申诉邮件模板](https://x.com/li9292/status/2107841995628548596)** — 分享成功解封的Claude申诉邮件原文。  
-  @li9292 · 2026-10-07
-- **[美区AppleID+PayPal订阅Claude](https://x.com/qwerty__cs/status/2107433178818551855)** — 无需礼品卡用美区Apple ID+PayPal内购Claude，可退款。  
-  @qwerty__cs · 2026-10-06
-- **[Grok Bot注册订阅Claude Code](https://x.com/KinGao476942/status/2106985933966832090)** — 用Grok Bot稳定注册并订阅Claude Code的新手指南。  
-  @KinGao476942 · 2026-10-05
-- **[Claude封号潮与应对](https://x.com/xiangxiang103/status/2105840597479383327)** — 国庆期间大量Claude封号，作者分析与建议。  
-  @xiangxiang103 · 2026-10-02
-- **[Claude账号申诉攻略](https://x.com/AISuperDomain/status/2105660384350744770)** — Claude被封后如何申诉。  
-  @AISuperDomain · 2026-10-01
-- **[GPT降智与封号原因](https://x.com/yanxi067/status/2100469616783102183)** — GPT变笨、账号被封原因与自查清单。  
-  @yanxi067 · 2026-09-17
-- **[官方订阅ChatGPT/Claude](https://x.com/suversal/status/2097245420397404529)** — 不找代充，自己官方订阅ChatGPT/Claude的方法。  
-  @suversal · 2026-09-08
-- **[招行万事达卡订阅 ChatGPT Plus 实操与避坑](https://x.com/yscai101/status/2094440632509177946)** — 用招商银行万事达卡订阅 ChatGPT Plus 的具体流程和常见坑。  
-  @yscai101 · 2026-08-31
-- **[7 块钱解锁 18 个月谷歌 Pro](https://x.com/CrazyKaomei/status/2093893997223923822)** — 低价开通 18 个月 Google AI Pro，无限 Nano Banana 生图和视频模型，附 Flow 速通攻略。  
-  @CrazyKaomei · 2026-08-30
-- **[美区Apple ID+PayPal+Starryblu订阅Claude](https://x.com/Lonely__MH/status/2093347789459906831)** — 介绍用美区Apple ID、美区PayPal搭配Starryblu卡内购订阅Claude，被封号也方便退款。  
-  @Lonely__MH · 2026-08-28
-
 <a id="cat-6"></a>
 
-## 娱乐与其他（15）
+## 娱乐与其他（16）
 
+- **[谷歌手机验证扫码发短信过不去的 2 招与根治设置](https://x.com/fangyuan093/status/2131943350055870511)** — 方圆讲解谷歌登录弹出二维码、要求 +86 手机向美国号码发验证短信却发不出去的原因，给出把网络切到中国台湾让收信号码变为 +886、安卓用 Google Messages 开启 RCS 两种办法，并建议进号后绑定验证器和通行密钥以免再次触发。  
+  @fangyuan093 · 2026-12-13
 - **[李志的 CD 机：翻专辑、放进桌上 CD 机的网页](https://x.com/miantiao_me/status/2131673908998963313)** — 面条提到 GPT-6.3 Astra 额度已重置，并分享网页「李志的 CD 机」（zhuang.bi）：可以翻看李志的 21 张专辑，选一张放进桌上的 CD 机，建议保存为 PWA 以获得更好的聆听效果。  
   @miantiao_me · 2026-12-12
 - **[黄仁勋国会听证会值得一看](https://x.com/ChrisSlacker/status/2129100812341416299)** — 作者认为想了解黄仁勋不能只看发布会，建议周末观看这场三个多小时的国会听证会，现场交锋比精心准备的演讲更能看出临场表现。  
@@ -809,8 +811,10 @@
 
 <a id="cat-7"></a>
 
-## 银行卡与支付（15）
+## 银行卡与支付（16）
 
+- **[国内 Visa 绑 Apple Pay 在苹果官网买礼品卡订阅 Claude Pro](https://x.com/theEarlyPanda/status/2132430982628434305)** — 早起的大熊猫图文讲解：把国内 Visa 卡绑进 Apple Pay，在苹果美国官网购买 25 美元礼品卡、刷脸付款，再在手机兑换余额并在 Claude App 内订阅 Pro；附 Purchase Not Completed、隐藏邮箱导致会员对不上、订阅需审核 72 小时三种报错处理，以及作者稳定使用 Claude 的网络配置。  
+  @theEarlyPanda · 2026-12-14
 - **[苹果美国官网用国内信用卡直购美区礼品卡](https://x.com/qiangdzrt/status/2130591633616064658)** — 支付宝上的美区 Apple 礼品卡缺货后，Will 实测在苹果美国官网以游客身份、用国内信用卡购买电子礼品卡并成功收到；第一次填美国免税州账单地址被拒，改成与银行卡一致的国内地址后付款通过。  
   @qiangdzrt · 2026-12-09
 - **[大陆信用卡绑 Apple Pay 直购美区礼品卡](https://x.com/suversal/status/2130131133174358284)** — 针对第三方美区礼品卡下架，作者分享用大陆 Visa/MasterCard 绑定 Apple Pay、在苹果美国官网直购礼品卡的步骤，并提醒账单地址填美国免税区、官网需用 Safari 才能用 Apple Pay 付款。  
@@ -844,8 +848,12 @@
 
 <a id="cat-8"></a>
 
-## 学习教育与思维（11）
+## 学习教育与思维（13）
 
+- **[Dan Koe：如果你在二十多岁感到迷茫，读这篇](https://x.com/thedankoe/status/2132159151375876178)** — Dan Koe 认为稳定职业和确定的人生路径本就是谎言，停滞等于消亡；他建议感到迷茫时先动手去做点什么，在做项目中学习，而不是先把所有知识学完，文末带着读者做一次梳理未来方向的练习。  
+  @thedankoe · 2026-12-14
+- **[现实的 7 个层次：没人交给你的人生说明书](https://x.com/Thefishermanm/status/2131059947295162769)** — 一篇葡萄牙语长文提出人并非都活在同一层次的现实里，把意识状态分为七层，逐层讲每层的内在感受、困住人的陷阱和离开的方法，并引用柏拉图、荣格、爱比克泰德、葛吉夫等思想家。  
+  @Thefishermanm · 2026-12-11
 - **[Claude 每天在用的 10 条提示词](https://x.com/0xluffy_eth/status/2118859229218189483)** — 作者分享使用 Claude 三年沉淀下来、几乎每天都在用的 10 条提示词，用来提升日常效率。  
   @0xluffy_eth · 2026-11-07
 - **[2小时建立AI认知体系](https://x.com/long_jingai/status/2111356255889723723)** — 一篇文章带零基础读者系统了解AI（企业内训同款）。  
