@@ -2,17 +2,17 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **409** 条书签 · 最后更新：2026-12-16 09:24（北京时间）
+共 **418** 条书签 · 最后更新：2026-12-17 09:17（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 104 条
-- [自媒体运营与赚钱](#cat-1) — 69 条
-- [翻墙 / VPS / 网络节点](#cat-2) — 58 条
-- [AI 编程与开发工具](#cat-3) — 57 条
+- [自媒体运营与赚钱](#cat-1) — 68 条
+- [AI 编程与开发工具](#cat-2) — 63 条
+- [翻墙 / VPS / 网络节点](#cat-3) — 59 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
 - [Grok Bot 玩法](#cat-5) — 38 条
-- [娱乐与其他](#cat-6) — 16 条
+- [娱乐与其他](#cat-6) — 19 条
 - [银行卡与支付](#cat-7) — 16 条
 - [学习教育与思维](#cat-8) — 13 条
 
@@ -231,7 +231,7 @@
 
 <a id="cat-1"></a>
 
-## 自媒体运营与赚钱（69）
+## 自媒体运营与赚钱（68）
 
 - **[推荐做 X 的都让 AI 做一个爆款选题看板](https://x.com/0xzouzou/status/2131771518598381942)** — 走走感叹 Lonely 分享的爆款选题工作台很惊艳，强烈建议认真做 X 的人都让 AI 给自己做一个这样的看板。  
   @0xzouzou · 2026-12-12
@@ -245,8 +245,6 @@
   @Bigwave521 · 2026-11-21
 - **[GPT Image 定制微信红包封面教程](https://x.com/Leviwoyun/status/2122997952658727372)** — 作者分享用 GPT Image 做定制微信红包封面的全流程，称学会后可到小红书或闲鱼接单，并说大约 5 分钟出图、转手可卖 10 块。  
   @Leviwoyun · 2026-11-18
-- **[Skill 全自动出片起号](https://x.com/GrayNoteLab/status/2122974136263999591)** — 作者用 skill 工具自动生成并剪辑 2 分钟视频，全程约 7 分半，称一天发两条到视频号，半个月涨了一批中老年粉丝。  
-  @GrayNoteLab · 2026-11-18
 - **[用 skill 复刻爆款视频起号变现](https://x.com/GrayNoteLab/status/2122963734536589800)** — 长文讲用 Renoise 的 skill 复刻对标账号的中老年故事向 AI 视频，全自动生成并剪辑后放到视频号橱窗带货。  
   @GrayNoteLab · 2026-11-18
 - **[小红书邪修起号教程](https://x.com/Yooeec3/status/2122271597851791640)** — 一篇小红书起号教程，作者称这套方法自己用过两次，最新一个号四天起号，内容从确定方向、拆对标、冷启动做到涨粉和承接。  
@@ -374,8 +372,141 @@
 
 <a id="cat-2"></a>
 
-## 翻墙 / VPS / 网络节点（58）
+## AI 编程与开发工具（63）
 
+- **[Orca、Mira、T3 Code 深度实测：10 项对比与选型建议](https://x.com/servasyy_ai/status/2133235548521406910)** — huangserva 发布 Orca、Mira、T3 Code 的深度实测长文，在同一台 Mac 上由两个测试员完成 10 项对比：Orca 适合长期分工的本地多 Bot 团队，Mira 上手最快且国内聊天软件接入最全，T3 Code 没有 Bot 但适合个人清爽写代码。  
+  @servasyy_ai · 2026-12-17
+- **[国行 iPhone 千问 Siri 换成 Claude、GPT、Gemini 的极简步骤](https://x.com/suversal/status/2133181029326508433)** — 苏码玩家录制演示并整理国行 iPhone 上千问 Siri 换用其他模型的极简步骤：先导入代理模块并开启 MITM，准备模型 API Key，在千问的反馈与申诉里填写并选择模型，再重新登录千问，并补充代理需常开、按量计费等实测细节。  
+  @suversal · 2026-12-16
+- **[GeminiDock v1.4 接入无头 Colab，一句话调用云端 GPU](https://x.com/hejingzhouai/status/2133142587418792425)** — 何境舟介绍 GeminiDock v1.4 更新：接入谷歌官方无头 Colab 算力，无需打开浏览器，在 Antigravity、Claude Code 或 Codex 里一句话即可按需拉起 T4/A100/H100 等云端 GPU，跑完自动取回结果并销毁实例，另附 v1.4.1 的远程 Mac 稳定性修复。  
+  @hejingzhouai · 2026-12-16
+- **[手机 5G 连 Orca 卡顿，揪出 Clash TUN 与小火箭分流的坑](https://x.com/zureA255062/status/2133117425445212417)** — 蔚蓝WEILANX 排查手机 5G 远程连 Orca 卡 5–7 秒的原因：Mac 上 Clash Verge TUN 把国内入口流量拐去海外，手机小火箭的直连模块未生效导致流量走代理；解决办法是绑定物理网卡，并用独立配置副本把主域名直连置顶，延迟降到约 30ms，相关配置已开源。  
+  @zureA255062 · 2026-12-16
+- **[用小火箭模块给国行 Siri 换上自己选的大模型](https://x.com/Ppayy23/status/2133039411470499872)** — 蒜泥介绍一个开源模块，可在本地拦截国行 Apple 智能中 Siri 发给千问的请求并转发到 DeepSeek、GPT、Claude、Gemini、Grok 等自选模型，给出升级 iOS、导入小火箭模块、开启 HTTPS 解密并信任证书、填写 API Key 的步骤。  
+  @Ppayy23 · 2026-12-16
+- **[用国内轻量云 + frp 自建中继，手机连 Mac Orca 从 13 秒降到 50ms](https://x.com/qi9098/status/2133014391008403504)** — Wousp 分享租一台国内轻量云、用 frp 自建私人中继的做法，把手机远程连接 Mac 上 Orca 的晚高峰响应从 6–13 秒压到约 50ms，并给出云端 frps、Mac 端 frpc、代理直连规则和手机配对的 4 步配置及注意事项。  
+  @qi9098 · 2026-12-16
+- **[让 Codex 学习 Anthropic 官方 Agent 工程技术并转成 Skills](https://x.com/goan999999/status/2132136165541069104)** — G哥分享让 Codex 系统学习 Anthropic 官方工程博客中 Agent 架构、多智能体、上下文工程、MCP、Skills、Harness 和评估等 16 个方向，并转化为可复用 Skills 的做法，附完整提示词，认为这样能明显增强 Codex 的工程能力。  
+  @goan999999 · 2026-12-13
+- **[Orca Bot + Gemini 4 Neon 的 4 个提效技巧](https://x.com/Jackywxsz/status/2130969786704330981)** — Jacky 用 6 分钟实战视频拆解 Orca Bot 搭配 Gemini 4 Neon 的用法：按大领域拆 Bot 而不建派活主控、跨 Bot 用 @ 协作交接、把复用已登录浏览器和防谄媚等规矩写进全局规则，并按任务轻重切换 Gemini 4 模型。  
+  @Jackywxsz · 2026-12-10
+- **[Antigravity 多 Pro 号接力的 3 个开源切号工具](https://x.com/fangyuan093/status/2130318402690449513)** — 作者介绍用多个 Pro 号接力、继续同一个对话来省下 Ultra 费用的思路，整理了 Antigravity-Manager 等 3 个 GitHub 开源切号工具，并提醒只从官方 Releases 下载、不要开启 API 反代以免封号。  
+  @fangyuan093 · 2026-12-08
+- **[碎片化编程：坐在电脑前写代码的时代正在结束](https://x.com/tongfeifan/status/2130206327775629391)** — Feifan 讲述用 Mira 的多个 Agent 在通勤等碎片时间用手机派活、拍板合并 PR 的「碎片化编程」，复盘为多 Agent 消息洪流重做 AI 收件箱的三次迭代，以及按职责给不同 Bot 分层配模型和用代码锁死底线的经验。  
+  @tongfeifan · 2026-12-08
+- **[Antigravity 新手第一天必装的 10 个开源插件](https://x.com/GeekCatX/status/2129863209708351754)** — 知识猫从 230+ 个社区插件目录中挑出 10 个免费开源的 Google Antigravity 插件（如 Agy Powertools、agy-fast、Context Mode、CodeGraph、EGM），按能解决的痛点排序，覆盖界面增强、省额度、上下文管理和架构评审等。  
+  @GeekCatX · 2026-12-07
+- **[给 Agent 搭配 Cua 和 ego lite](https://x.com/gkxspace/status/2127375467552587921)** — 作者建议无论用 T3 Code、Orca 还是 Conductor，都配上 Cua 和 ego lite：Cua 可在后台读取原生控件并操控单个桌面软件，ego lite 能同步浏览器登录态，并为每个 Agent 任务开独立后台 Space。  
+  @gkxspace · 2026-11-30
+- **[全栈到桌面端的常用技术栈盘点](https://x.com/realchendahuang/status/2124508785482072194)** — 作者整理了自己目前常用的技术栈，覆盖 React 全栈 Web、Oxc 前端工具链、Cloudflare 小工具、Go 高并发服务，以及自建数据库、跨平台桌面端和抓数脚本。  
+  @realchendahuang · 2026-11-22
+- **[Antigravity 最新版保姆级实战手册](https://x.com/GeekCatX/status/2124116586105893068)** — 长文按最新版梳理 Google Antigravity 的安装汉化、模型省额度、/swarm 蜂群、视频反推和深度长文写作，并附上可复制的命令与提示词。  
+  @GeekCatX · 2026-11-21
+- **[给 Agent 的 12 条普世智慧与 uw-mode](https://x.com/longhaiqwe123/status/2123784333018456547)** — 作者把适合 Agent 执行的 12 条普世智慧拆解成 7 条常驻规则，并开源为 uw-mode 技能，附 12 张图解，用来约束 Agent 的做事与协作底线。  
+  @longhaiqwe123 · 2026-11-20
+- **[Pake 支持桌面端打包网页应用](https://x.com/HiTw93/status/2122960402665668728)** — Pake 新增桌面端，可以把网页一键打包成 Mac、Windows、Linux 应用，并内置约 500 个网站配置和去广告插件；命令行版仍免费开源。  
+  @HiTw93 · 2026-11-18
+- **[用 Agent 干活常用的两句 Prompt](https://x.com/Khazix0918/status/2122268349707219333)** — 作者分享最近两个月用 Agent 干活最常用的两句提示词：从第一性原理找原因再修复，以及先提问对齐喜好再出三版方案。  
+  @Khazix0918 · 2026-11-16
+- **[Herdr：统管多个 AI Agent 的工作台](https://x.com/suversal/status/2120057757487489424)** — 介绍 Herdr，一款把多个项目里的 Claude Code、Codex 等 AI Agent 收进同一工作台，可查看状态并一键跳转的管理工具。  
+  @suversal · 2026-11-10
+- **[CC Desk Tunnel：Claude 跑 VPS、文件留本地](https://x.com/JustLikeBit/status/2119350968743563340)** — 开源工具，让 VPS 上的 Claude Code 通过通道直接读写本地文件、跑命令，并提醒防封风险。  
+  @JustLikeBit · 2026-11-08
+- **[Google Colab 免费云端显卡的十种玩法](https://x.com/yyyole/status/2119096607752781869)** — 介绍免费版 Colab 就能用上 16G 显存的 NVIDIA T4，并列出部署开源大模型、生图、语音、视频、微调和数据分析等十种用法。  
+  @yyyole · 2026-11-07
+- **[Mac 终端 Ghostty 配置指南](https://x.com/suversal/status/2117876089334956384)** — 一步步把 Mac 终端换成 Ghostty，并搭配 zsh、eza、zoxide 等工具打造高颜值高效终端。  
+  @suversal · 2026-11-04
+- **[Cloudflare从0到1全攻略](https://x.com/AdrianPunk115/status/2116848372854267963)** — 万字长文讲解Cloudflare的DNS、域名邮箱、Workers、存储、防护和AI等功能的使用方法。  
+  @AdrianPunk115 · 2026-11-01
+- **[年度最佳 Agent 工具：Finch](https://x.com/chenbimo/status/2116822474533048714)** — 作者推荐 Finch，称其为年度最佳 Agent 工具。  
+  @chenbimo · 2026-11-01
+- **[Ghostty 作者新作 Rex 终端](https://x.com/alin_zone/status/2116102817119396040)** — Ghostty 作者推出结合原生终端和 Tmux 的 Rex 终端，支持状态感知、原生接入 Claude Code/Codex 和远程连接，目前 macOS 内测。  
+  @alin_zone · 2026-10-30
+- **[instabox 云主机上手须知](https://x.com/morganxu45/status/2115303778245394929)** — 船长AI 介绍 instabox：4核8G、带公网入口免 VPN，预装 Claude、Codex 等开发环境，可补 Muse 短板。  
+  @morganxu45 · 2026-10-28
+- **[用 GPT-6.1 Terra 跑浏览器操控任务](https://x.com/Khazix0918/status/2115093669657371061)** — 作者让 Claude 调用 Codex 操控浏览器和电脑，实测新出的 GPT-6.1 Terra 又快又稳又省，于是切为默认模型。  
+  @Khazix0918 · 2026-10-27
+- **[FDE 实战：海量多模态数据清洗](https://x.com/miles_mazy/status/2115006510979801566)** — 以美妆企业项目为例，讲解把小红书、抖音等平台的多模态数据清洗、关联、核验并入库的八步通用链路。  
+  @miles_mazy · 2026-10-27
+- **[用 VPS 搭建自己的 AI API 中转站](https://x.com/0xjackkk/status/2113972267386618086)** — 手把手教你在 VPS 上用 New API（可选 CLIProxyAPI）+ Docker + Nginx + Cloudflare 搭建 AI API 中转站。  
+  @0xjackkk · 2026-10-24
+- **[Claude Code 远程方案：Tailscale + SSH + tmux](https://x.com/xiaomovps/status/2113664233493983317)** — 用 Tailscale 组网、SSH 远程、tmux 保持会话，随时随地稳定使用家里电脑上的 Claude Code。  
+  @xiaomovps · 2026-10-24
+- **[Claude Code 90 秒破解酒店门锁](https://x.com/make_claude/status/2112962578020217145)** — 讲述用 Claude Code 扫描酒店房间蓝牙设备，逆向老旧 BLE 协议打开门锁的故事。  
+  @make_claude · 2026-10-22
+- **[谷歌8.99美元订阅Bug](https://x.com/mjjwiki/status/2112560043531133408)** — 吐槽谷歌只修复了美区8.99美元订阅漏洞，Antigravity中Gemini 4 Argon或被滥用。  
+  @mjjwiki · 2026-10-20
+- **[Magpie：统一管理多个AI编程工具的模型](https://x.com/vincemask/status/2112528519091945666)** — 开源本地网关Magpie，统一管理Claude Code、Codex等Agent的模型与API，支持协议互转、复用订阅和自动切换。  
+  @vincemask · 2026-10-20
+- **[多端开发技术选型](https://x.com/HiTw93/status/2112526198807183766)** — 聊Web、跨端、原生等桌面/移动开发技术路线及用Mac开发Windows软件。  
+  @HiTw93 · 2026-10-20
+- **[Muse监控VPS黑五优惠](https://x.com/zenjian8/status/2112399976915419440)** — 让Muse定时监控VPS优惠并主动发邮件提醒。  
+  @zenjian8 · 2026-10-20
+- **[AI项目方案跨电脑跨窗口续接](https://x.com/cryozerolabs/status/2112332630914179240)** — 解决与AI聊出的方案上下文在换电脑、换窗口时丢失的问题。  
+  @cryozerolabs · 2026-10-20
+- **[好用的前端提示词](https://x.com/jakevin7/status/2112244985156481059)** — 指定shadcn/ui、Lucide、Motion等统一库，让AI一次写出高质量前端的提示词。  
+  @jakevin7 · 2026-10-20
+- **[互联网赛博大善人](https://x.com/aronhouyu/status/2112025121582198860)** — 列举Cloudflare、GitHub、YouTube、Tailscale等免费良心服务。  
+  @aronhouyu · 2026-10-19
+- **[Personal Agent踩坑与提示语](https://x.com/aiwarts/status/2111812368972022217)** — 测评四款个人Agent，用3个提示语提升任务成功率。  
+  @aiwarts · 2026-10-18
+- **[codex-openpencil设计工具](https://x.com/FiniYang/status/2111665335510417893)** — 开源OpenPencil接入Codex，一句话生成可编辑设计稿并导出代码。  
+  @FiniYang · 2026-10-18
+- **[DSH把ESP32刷成AI音箱](https://x.com/xiangxiang103/status/2110948324543193560)** — 零命令零模型费用DSH把ESP32-S3刷成AI音箱。  
+  @xiangxiang103 · 2026-10-16
+- **[华为云200元代金券与免费Tokens](https://x.com/mjjwiki/status/2110933659100606574)** — 报名华为开发者大赛领取华为云代金券和每日免费模型Tokens。  
+  @mjjwiki · 2026-10-16
+- **[AI新闻雷达开源项目](https://x.com/grgerwcwetwet/status/2110697299819319741)** — 聚合 X、Telegram、Reddit 等多源并用 AI 筛选评分、生成中英文每日简报的开源项目。  
+  @grgerwcwetwet · 2026-10-15
+- **[Claude+Atypica做网站出单](https://x.com/gkxspace/status/2109970698303373750)** — 用Claude快速建站并借Atypica做市场分析，网站开始出单。  
+  @gkxspace · 2026-10-13
+- **[Magpie：ccswitch替代品](https://x.com/qizong007/status/2109871900297928909)** — 推荐Magpie，可多账号路由Codex等，功能强于ccswitch。  
+  @qizong007 · 2026-10-13
+- **[技术图解类开源项目](https://x.com/seekjourney/status/2109837538831765731)** — Archify、Diagram Design等技术图解项目登上GitHub Trending。  
+  @seekjourney · 2026-10-13
+- **[Codex无人值守跑3天](https://x.com/yupi996/status/2109802044189970471)** — 开发者dzhng让Codex连续自主运行3天并开源成Skill。  
+  @yupi996 · 2026-10-13
+- **[MLH免费Cursor Pro避坑](https://x.com/lidageai/status/2109416559043383395)** — MLH活动领取Cursor Pro兑换码的避坑指南。  
+  @lidageai · 2026-10-12
+- **[免费白嫖Cursor Pro](https://x.com/xiaomovps/status/2109209672192500125)** — MLH Global Hack Week免学生认证送Cursor Pro。  
+  @xiaomovps · 2026-10-11
+- **[Cloudflare从入门到精通](https://x.com/xiaomovps/status/2108371593747709979)** — 万字长文讲用Cloudflare搞定建站、邮箱、存储和AI后端。  
+  @xiaomovps · 2026-10-09
+- **[28元搭建个人网站](https://x.com/Chchenhao0129/status/2106257023910441081)** — 从0到1低成本搭建个人网站。  
+  @Chchenhao0129 · 2026-10-03
+- **[理解语言模型输出的建议](https://x.com/karpathy/status/2105819303471976479)** — 关于花更多时间理解LLM输出的思考与技巧（英文）。  
+  @karpathy · 2026-10-02
+- **[免费域名邮箱教程](https://x.com/Lonely__MH/status/2104878176811807050)** — Cloudflare+Gmail+Resend 5分钟配置免费个人域名邮箱。  
+  @Lonely__MH · 2026-09-29
+- **[JEV全自动答题](https://x.com/SUOHA_AI/status/2102091983292358839)** — 用JEV 21秒自动完成阿里云AI认证模拟考。  
+  @SUOHA_AI · 2026-09-22
+- **[Matt Pocock访谈：grill me](https://x.com/shao__meng/status/2100560279209979934)** — Skills作者谈grill me与wayfinder工作流。  
+  @shao__meng · 2026-09-17
+- **[更高效的Grill-Me用法](https://x.com/kasong2048/status/2100509534880137457)** — 把需求对齐视为需求树遍历的更高效方法。  
+  @kasong2048 · 2026-09-17
+- **[网页版ChatGPT接手本地项目](https://x.com/samdychan/status/2098276183867789567)** — Codex额度用完后用网页ChatGPT继续本地开发的教程。  
+  @samdychan · 2026-09-11
+- **[数字生命卡兹克实测 GPT-6 Astra](https://x.com/Khazix0918/status/2096239497713451194)** — 卡兹克上手实测 GPT-6 Astra 的长文，认为那个领先的 OpenAI 又回来了。  
+  @Khazix0918 · 2026-09-05
+- **[给 GPT-6 Astra 清理过时 Skills 的提示词](https://x.com/Lonely__MH/status/2096146061597241503)** — 转述 OpenAI 研发观点：旧的强制读仓、频繁测试类 Skills 已成负优化，附让 Codex 审计清理的提示词。  
+  @Lonely__MH · 2026-09-05
+- **[为 GPT-6 Astra 重新思考 skills 和提示词](https://x.com/pvncher/status/2095991462416490862)** — eric provencher 长文讨论模型变强后，skills 与提示词应如何精简和重写。  
+  @pvncher · 2026-09-05
+- **[Codex 最推荐的 15 个 skill](https://x.com/XiaohuiAI666/status/2095130302381494664)** — 程序员小灰整理的 15 个值得收藏的 Codex skill。  
+  @XiaohuiAI666 · 2026-09-02
+- **[Codex 实战：零代码搭建个人网站](https://x.com/miles_mazy/status/2095079179553505737)** — Miles Ma 的 Codex 实战系列，演示不写代码搭建个人网站的全流程。  
+  @miles_mazy · 2026-09-02
+- **[做设计门槛没了：附 3 个神仙 Skill](https://x.com/aikangarooking/status/2095029418070884381)** — 袋鼠帝推荐 3 个让 AI 完成设计工作的实用 Skill。  
+  @aikangarooking · 2026-09-02
+- **[Codex 实战：零代码开发微信小程序](https://x.com/miles_mazy/status/2094325966080532889)** — Miles Ma 的 Codex 实战系列，演示不写代码开发一个微信小程序。  
+  @miles_mazy · 2026-08-31
+
+<a id="cat-3"></a>
+
+## 翻墙 / VPS / 网络节点（59）
+
+- **[买 DMIT 高端线路 VPS 翻墙是浪费](https://x.com/Colinclean2/status/2133023122865709399)** — 名侦探柯零认为用 DMIT 高端线路机器翻墙纯属浪费，普通人自建用最低配普通线路 VPS 就够看 4K 油管，真要速度不如买 IEPL/IPLC 机场，比养一台高端机划算得多。  
+  @Colinclean2 · 2026-12-16
 - **[请教 DMIT＋美国静态 ISP 方案是否靠谱](https://x.com/JustLikeBit/status/2125149682116579355)** — 作者分享一套约 15 美元/月的方案：用 DMIT 洛杉矶 VPS 作前置、CliProxy 美国静态 ISP 作落地，让 Claude 和 X 看到固定家宽 IP，并询问这样用是否靠谱。  
   @JustLikeBit · 2026-11-24
 - **[新手自建节点建议](https://x.com/InfiCheesy/status/2119391434688356496)** — 建议平时用 vless+tcp+reality 或 vmess+ws+tls，机器很差时才考虑 UDP 节点。  
@@ -492,125 +623,6 @@
   @gkxspace · 2026-08-31
 - **[60元搭建VLESS+Reality](https://x.com/xaiwind/status/2067050155015340111)** — 双ISP服务器+Sing-box搭建VPN的小白指引。  
   @xaiwind · 2026-06-17
-
-<a id="cat-3"></a>
-
-## AI 编程与开发工具（57）
-
-- **[让 Codex 学习 Anthropic 官方 Agent 工程技术并转成 Skills](https://x.com/goan999999/status/2132136165541069104)** — G哥分享让 Codex 系统学习 Anthropic 官方工程博客中 Agent 架构、多智能体、上下文工程、MCP、Skills、Harness 和评估等 16 个方向，并转化为可复用 Skills 的做法，附完整提示词，认为这样能明显增强 Codex 的工程能力。  
-  @goan999999 · 2026-12-13
-- **[Orca Bot + Gemini 4 Neon 的 4 个提效技巧](https://x.com/Jackywxsz/status/2130969786704330981)** — Jacky 用 6 分钟实战视频拆解 Orca Bot 搭配 Gemini 4 Neon 的用法：按大领域拆 Bot 而不建派活主控、跨 Bot 用 @ 协作交接、把复用已登录浏览器和防谄媚等规矩写进全局规则，并按任务轻重切换 Gemini 4 模型。  
-  @Jackywxsz · 2026-12-10
-- **[Antigravity 多 Pro 号接力的 3 个开源切号工具](https://x.com/fangyuan093/status/2130318402690449513)** — 作者介绍用多个 Pro 号接力、继续同一个对话来省下 Ultra 费用的思路，整理了 Antigravity-Manager 等 3 个 GitHub 开源切号工具，并提醒只从官方 Releases 下载、不要开启 API 反代以免封号。  
-  @fangyuan093 · 2026-12-08
-- **[碎片化编程：坐在电脑前写代码的时代正在结束](https://x.com/tongfeifan/status/2130206327775629391)** — Feifan 讲述用 Mira 的多个 Agent 在通勤等碎片时间用手机派活、拍板合并 PR 的「碎片化编程」，复盘为多 Agent 消息洪流重做 AI 收件箱的三次迭代，以及按职责给不同 Bot 分层配模型和用代码锁死底线的经验。  
-  @tongfeifan · 2026-12-08
-- **[Antigravity 新手第一天必装的 10 个开源插件](https://x.com/GeekCatX/status/2129863209708351754)** — 知识猫从 230+ 个社区插件目录中挑出 10 个免费开源的 Google Antigravity 插件（如 Agy Powertools、agy-fast、Context Mode、CodeGraph、EGM），按能解决的痛点排序，覆盖界面增强、省额度、上下文管理和架构评审等。  
-  @GeekCatX · 2026-12-07
-- **[给 Agent 搭配 Cua 和 ego lite](https://x.com/gkxspace/status/2127375467552587921)** — 作者建议无论用 T3 Code、Orca 还是 Conductor，都配上 Cua 和 ego lite：Cua 可在后台读取原生控件并操控单个桌面软件，ego lite 能同步浏览器登录态，并为每个 Agent 任务开独立后台 Space。  
-  @gkxspace · 2026-11-30
-- **[全栈到桌面端的常用技术栈盘点](https://x.com/realchendahuang/status/2124508785482072194)** — 作者整理了自己目前常用的技术栈，覆盖 React 全栈 Web、Oxc 前端工具链、Cloudflare 小工具、Go 高并发服务，以及自建数据库、跨平台桌面端和抓数脚本。  
-  @realchendahuang · 2026-11-22
-- **[Antigravity 最新版保姆级实战手册](https://x.com/GeekCatX/status/2124116586105893068)** — 长文按最新版梳理 Google Antigravity 的安装汉化、模型省额度、/swarm 蜂群、视频反推和深度长文写作，并附上可复制的命令与提示词。  
-  @GeekCatX · 2026-11-21
-- **[给 Agent 的 12 条普世智慧与 uw-mode](https://x.com/longhaiqwe123/status/2123784333018456547)** — 作者把适合 Agent 执行的 12 条普世智慧拆解成 7 条常驻规则，并开源为 uw-mode 技能，附 12 张图解，用来约束 Agent 的做事与协作底线。  
-  @longhaiqwe123 · 2026-11-20
-- **[Pake 支持桌面端打包网页应用](https://x.com/HiTw93/status/2122960402665668728)** — Pake 新增桌面端，可以把网页一键打包成 Mac、Windows、Linux 应用，并内置约 500 个网站配置和去广告插件；命令行版仍免费开源。  
-  @HiTw93 · 2026-11-18
-- **[用 Agent 干活常用的两句 Prompt](https://x.com/Khazix0918/status/2122268349707219333)** — 作者分享最近两个月用 Agent 干活最常用的两句提示词：从第一性原理找原因再修复，以及先提问对齐喜好再出三版方案。  
-  @Khazix0918 · 2026-11-16
-- **[Herdr：统管多个 AI Agent 的工作台](https://x.com/suversal/status/2120057757487489424)** — 介绍 Herdr，一款把多个项目里的 Claude Code、Codex 等 AI Agent 收进同一工作台，可查看状态并一键跳转的管理工具。  
-  @suversal · 2026-11-10
-- **[CC Desk Tunnel：Claude 跑 VPS、文件留本地](https://x.com/JustLikeBit/status/2119350968743563340)** — 开源工具，让 VPS 上的 Claude Code 通过通道直接读写本地文件、跑命令，并提醒防封风险。  
-  @JustLikeBit · 2026-11-08
-- **[Google Colab 免费云端显卡的十种玩法](https://x.com/yyyole/status/2119096607752781869)** — 介绍免费版 Colab 就能用上 16G 显存的 NVIDIA T4，并列出部署开源大模型、生图、语音、视频、微调和数据分析等十种用法。  
-  @yyyole · 2026-11-07
-- **[Mac 终端 Ghostty 配置指南](https://x.com/suversal/status/2117876089334956384)** — 一步步把 Mac 终端换成 Ghostty，并搭配 zsh、eza、zoxide 等工具打造高颜值高效终端。  
-  @suversal · 2026-11-04
-- **[Cloudflare从0到1全攻略](https://x.com/AdrianPunk115/status/2116848372854267963)** — 万字长文讲解Cloudflare的DNS、域名邮箱、Workers、存储、防护和AI等功能的使用方法。  
-  @AdrianPunk115 · 2026-11-01
-- **[年度最佳 Agent 工具：Finch](https://x.com/chenbimo/status/2116822474533048714)** — 作者推荐 Finch，称其为年度最佳 Agent 工具。  
-  @chenbimo · 2026-11-01
-- **[Ghostty 作者新作 Rex 终端](https://x.com/alin_zone/status/2116102817119396040)** — Ghostty 作者推出结合原生终端和 Tmux 的 Rex 终端，支持状态感知、原生接入 Claude Code/Codex 和远程连接，目前 macOS 内测。  
-  @alin_zone · 2026-10-30
-- **[instabox 云主机上手须知](https://x.com/morganxu45/status/2115303778245394929)** — 船长AI 介绍 instabox：4核8G、带公网入口免 VPN，预装 Claude、Codex 等开发环境，可补 Muse 短板。  
-  @morganxu45 · 2026-10-28
-- **[用 GPT-6.1 Terra 跑浏览器操控任务](https://x.com/Khazix0918/status/2115093669657371061)** — 作者让 Claude 调用 Codex 操控浏览器和电脑，实测新出的 GPT-6.1 Terra 又快又稳又省，于是切为默认模型。  
-  @Khazix0918 · 2026-10-27
-- **[FDE 实战：海量多模态数据清洗](https://x.com/miles_mazy/status/2115006510979801566)** — 以美妆企业项目为例，讲解把小红书、抖音等平台的多模态数据清洗、关联、核验并入库的八步通用链路。  
-  @miles_mazy · 2026-10-27
-- **[用 VPS 搭建自己的 AI API 中转站](https://x.com/0xjackkk/status/2113972267386618086)** — 手把手教你在 VPS 上用 New API（可选 CLIProxyAPI）+ Docker + Nginx + Cloudflare 搭建 AI API 中转站。  
-  @0xjackkk · 2026-10-24
-- **[Claude Code 远程方案：Tailscale + SSH + tmux](https://x.com/xiaomovps/status/2113664233493983317)** — 用 Tailscale 组网、SSH 远程、tmux 保持会话，随时随地稳定使用家里电脑上的 Claude Code。  
-  @xiaomovps · 2026-10-24
-- **[Claude Code 90 秒破解酒店门锁](https://x.com/make_claude/status/2112962578020217145)** — 讲述用 Claude Code 扫描酒店房间蓝牙设备，逆向老旧 BLE 协议打开门锁的故事。  
-  @make_claude · 2026-10-22
-- **[谷歌8.99美元订阅Bug](https://x.com/mjjwiki/status/2112560043531133408)** — 吐槽谷歌只修复了美区8.99美元订阅漏洞，Antigravity中Gemini 4 Argon或被滥用。  
-  @mjjwiki · 2026-10-20
-- **[Magpie：统一管理多个AI编程工具的模型](https://x.com/vincemask/status/2112528519091945666)** — 开源本地网关Magpie，统一管理Claude Code、Codex等Agent的模型与API，支持协议互转、复用订阅和自动切换。  
-  @vincemask · 2026-10-20
-- **[多端开发技术选型](https://x.com/HiTw93/status/2112526198807183766)** — 聊Web、跨端、原生等桌面/移动开发技术路线及用Mac开发Windows软件。  
-  @HiTw93 · 2026-10-20
-- **[Muse监控VPS黑五优惠](https://x.com/zenjian8/status/2112399976915419440)** — 让Muse定时监控VPS优惠并主动发邮件提醒。  
-  @zenjian8 · 2026-10-20
-- **[AI项目方案跨电脑跨窗口续接](https://x.com/cryozerolabs/status/2112332630914179240)** — 解决与AI聊出的方案上下文在换电脑、换窗口时丢失的问题。  
-  @cryozerolabs · 2026-10-20
-- **[好用的前端提示词](https://x.com/jakevin7/status/2112244985156481059)** — 指定shadcn/ui、Lucide、Motion等统一库，让AI一次写出高质量前端的提示词。  
-  @jakevin7 · 2026-10-20
-- **[互联网赛博大善人](https://x.com/aronhouyu/status/2112025121582198860)** — 列举Cloudflare、GitHub、YouTube、Tailscale等免费良心服务。  
-  @aronhouyu · 2026-10-19
-- **[Personal Agent踩坑与提示语](https://x.com/aiwarts/status/2111812368972022217)** — 测评四款个人Agent，用3个提示语提升任务成功率。  
-  @aiwarts · 2026-10-18
-- **[codex-openpencil设计工具](https://x.com/FiniYang/status/2111665335510417893)** — 开源OpenPencil接入Codex，一句话生成可编辑设计稿并导出代码。  
-  @FiniYang · 2026-10-18
-- **[DSH把ESP32刷成AI音箱](https://x.com/xiangxiang103/status/2110948324543193560)** — 零命令零模型费用DSH把ESP32-S3刷成AI音箱。  
-  @xiangxiang103 · 2026-10-16
-- **[华为云200元代金券与免费Tokens](https://x.com/mjjwiki/status/2110933659100606574)** — 报名华为开发者大赛领取华为云代金券和每日免费模型Tokens。  
-  @mjjwiki · 2026-10-16
-- **[AI新闻雷达开源项目](https://x.com/grgerwcwetwet/status/2110697299819319741)** — 聚合 X、Telegram、Reddit 等多源并用 AI 筛选评分、生成中英文每日简报的开源项目。  
-  @grgerwcwetwet · 2026-10-15
-- **[Claude+Atypica做网站出单](https://x.com/gkxspace/status/2109970698303373750)** — 用Claude快速建站并借Atypica做市场分析，网站开始出单。  
-  @gkxspace · 2026-10-13
-- **[Magpie：ccswitch替代品](https://x.com/qizong007/status/2109871900297928909)** — 推荐Magpie，可多账号路由Codex等，功能强于ccswitch。  
-  @qizong007 · 2026-10-13
-- **[技术图解类开源项目](https://x.com/seekjourney/status/2109837538831765731)** — Archify、Diagram Design等技术图解项目登上GitHub Trending。  
-  @seekjourney · 2026-10-13
-- **[Codex无人值守跑3天](https://x.com/yupi996/status/2109802044189970471)** — 开发者dzhng让Codex连续自主运行3天并开源成Skill。  
-  @yupi996 · 2026-10-13
-- **[MLH免费Cursor Pro避坑](https://x.com/lidageai/status/2109416559043383395)** — MLH活动领取Cursor Pro兑换码的避坑指南。  
-  @lidageai · 2026-10-12
-- **[免费白嫖Cursor Pro](https://x.com/xiaomovps/status/2109209672192500125)** — MLH Global Hack Week免学生认证送Cursor Pro。  
-  @xiaomovps · 2026-10-11
-- **[Cloudflare从入门到精通](https://x.com/xiaomovps/status/2108371593747709979)** — 万字长文讲用Cloudflare搞定建站、邮箱、存储和AI后端。  
-  @xiaomovps · 2026-10-09
-- **[28元搭建个人网站](https://x.com/Chchenhao0129/status/2106257023910441081)** — 从0到1低成本搭建个人网站。  
-  @Chchenhao0129 · 2026-10-03
-- **[理解语言模型输出的建议](https://x.com/karpathy/status/2105819303471976479)** — 关于花更多时间理解LLM输出的思考与技巧（英文）。  
-  @karpathy · 2026-10-02
-- **[免费域名邮箱教程](https://x.com/Lonely__MH/status/2104878176811807050)** — Cloudflare+Gmail+Resend 5分钟配置免费个人域名邮箱。  
-  @Lonely__MH · 2026-09-29
-- **[JEV全自动答题](https://x.com/SUOHA_AI/status/2102091983292358839)** — 用JEV 21秒自动完成阿里云AI认证模拟考。  
-  @SUOHA_AI · 2026-09-22
-- **[Matt Pocock访谈：grill me](https://x.com/shao__meng/status/2100560279209979934)** — Skills作者谈grill me与wayfinder工作流。  
-  @shao__meng · 2026-09-17
-- **[更高效的Grill-Me用法](https://x.com/kasong2048/status/2100509534880137457)** — 把需求对齐视为需求树遍历的更高效方法。  
-  @kasong2048 · 2026-09-17
-- **[网页版ChatGPT接手本地项目](https://x.com/samdychan/status/2098276183867789567)** — Codex额度用完后用网页ChatGPT继续本地开发的教程。  
-  @samdychan · 2026-09-11
-- **[数字生命卡兹克实测 GPT-6 Astra](https://x.com/Khazix0918/status/2096239497713451194)** — 卡兹克上手实测 GPT-6 Astra 的长文，认为那个领先的 OpenAI 又回来了。  
-  @Khazix0918 · 2026-09-05
-- **[给 GPT-6 Astra 清理过时 Skills 的提示词](https://x.com/Lonely__MH/status/2096146061597241503)** — 转述 OpenAI 研发观点：旧的强制读仓、频繁测试类 Skills 已成负优化，附让 Codex 审计清理的提示词。  
-  @Lonely__MH · 2026-09-05
-- **[为 GPT-6 Astra 重新思考 skills 和提示词](https://x.com/pvncher/status/2095991462416490862)** — eric provencher 长文讨论模型变强后，skills 与提示词应如何精简和重写。  
-  @pvncher · 2026-09-05
-- **[Codex 最推荐的 15 个 skill](https://x.com/XiaohuiAI666/status/2095130302381494664)** — 程序员小灰整理的 15 个值得收藏的 Codex skill。  
-  @XiaohuiAI666 · 2026-09-02
-- **[Codex 实战：零代码搭建个人网站](https://x.com/miles_mazy/status/2095079179553505737)** — Miles Ma 的 Codex 实战系列，演示不写代码搭建个人网站的全流程。  
-  @miles_mazy · 2026-09-02
-- **[做设计门槛没了：附 3 个神仙 Skill](https://x.com/aikangarooking/status/2095029418070884381)** — 袋鼠帝推荐 3 个让 AI 完成设计工作的实用 Skill。  
-  @aikangarooking · 2026-09-02
-- **[Codex 实战：零代码开发微信小程序](https://x.com/miles_mazy/status/2094325966080532889)** — Miles Ma 的 Codex 实战系列，演示不写代码开发一个微信小程序。  
-  @miles_mazy · 2026-08-31
 
 <a id="cat-4"></a>
 
@@ -776,8 +788,14 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（16）
+## 娱乐与其他（19）
 
+- **[悬赏求助：解决谷歌邮箱登录时出现带手机号的二维码](https://x.com/YirongHe49025/status/2133052672869851449)** — yirong he 发帖悬赏，寻找能解决谷歌邮箱登录时出现带手机号二维码验证的办法，并请能解决的人带价联系。  
+  @YirongHe49025 · 2026-12-16
+- **[12月16日早间羊毛汇总：GPT 额度重置、免费代理与限免软件](https://x.com/fanfankp/status/2132997317783335068)** — fanfan 整理的 12 月 16 日早间羊毛汇总，涵盖 GPT 额度重置与 Chat/Work 合并、日区 Gemini 学生 Pro 掉订阅、DeepSeek 限免、免费代理、公益 API 站、免费域名及多款限免 App 等信息。  
+  @fanfankp · 2026-12-16
+- **[谷歌验证被要求发国际短信时，改用台湾号码手动发送的办法](https://x.com/zhemu_ai/status/2132849065540890770)** — 折木介绍登录谷歌或使用 Antigravity 时被要求发送国际短信、国内卡发不出去的解决思路：切到台湾节点打开短链，用 F12 抓取并解码 sms://+886 地址，再用手机向该号码原样发送指定内容完成验证，并提醒打开发港澳台短信及避免触发风控。  
+  @zhemu_ai · 2026-12-15
 - **[谷歌手机验证扫码发短信过不去的 2 招与根治设置](https://x.com/fangyuan093/status/2131943350055870511)** — 方圆讲解谷歌登录弹出二维码、要求 +86 手机向美国号码发验证短信却发不出去的原因，给出把网络切到中国台湾让收信号码变为 +886、安卓用 Google Messages 开启 RCS 两种办法，并建议进号后绑定验证器和通行密钥以免再次触发。  
   @fangyuan093 · 2026-12-13
 - **[李志的 CD 机：翻专辑、放进桌上 CD 机的网页](https://x.com/miantiao_me/status/2131673908998963313)** — 面条提到 GPT-6.3 Astra 额度已重置，并分享网页「李志的 CD 机」（zhuang.bi）：可以翻看李志的 21 张专辑，选一张放进桌上的 CD 机，建议保存为 PWA 以获得更好的聆听效果。  
