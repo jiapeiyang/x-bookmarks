@@ -2,19 +2,19 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **418** 条书签 · 最后更新：2026-12-17 09:17（北京时间）
+共 **425** 条书签 · 最后更新：2026-12-18 09:18（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 104 条
 - [自媒体运营与赚钱](#cat-1) — 68 条
-- [AI 编程与开发工具](#cat-2) — 63 条
+- [AI 编程与开发工具](#cat-2) — 67 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 59 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
 - [Grok Bot 玩法](#cat-5) — 38 条
-- [娱乐与其他](#cat-6) — 19 条
+- [娱乐与其他](#cat-6) — 20 条
 - [银行卡与支付](#cat-7) — 16 条
-- [学习教育与思维](#cat-8) — 13 条
+- [学习教育与思维](#cat-8) — 15 条
 
 <a id="cat-0"></a>
 
@@ -372,20 +372,28 @@
 
 <a id="cat-2"></a>
 
-## AI 编程与开发工具（63）
+## AI 编程与开发工具（67）
 
+- **[自建国内 Tailscale DERP 中继，加速手机连 Orca](https://x.com/MarcosPurs46815/status/2133391604107059344)** — Archer中了箭 分享在国内云服务器上自建 Tailscale DERP 中继的做法，把手机连电脑 Orca 的延迟从官方约 245ms 降到约 14ms，给出放行端口、IP 自签证书、derper 防白嫖、ACL 配置 4 步和可直接交给 Agent 的提示词。  
+  @MarcosPurs46815 · 2026-12-17
 - **[Orca、Mira、T3 Code 深度实测：10 项对比与选型建议](https://x.com/servasyy_ai/status/2133235548521406910)** — huangserva 发布 Orca、Mira、T3 Code 的深度实测长文，在同一台 Mac 上由两个测试员完成 10 项对比：Orca 适合长期分工的本地多 Bot 团队，Mira 上手最快且国内聊天软件接入最全，T3 Code 没有 Bot 但适合个人清爽写代码。  
   @servasyy_ai · 2026-12-17
 - **[国行 iPhone 千问 Siri 换成 Claude、GPT、Gemini 的极简步骤](https://x.com/suversal/status/2133181029326508433)** — 苏码玩家录制演示并整理国行 iPhone 上千问 Siri 换用其他模型的极简步骤：先导入代理模块并开启 MITM，准备模型 API Key，在千问的反馈与申诉里填写并选择模型，再重新登录千问，并补充代理需常开、按量计费等实测细节。  
   @suversal · 2026-12-16
+- **[用好 Orca 看这一篇就够：10 个 AI 管 100 件事还不乱](https://x.com/lhfflb/status/2133174616017498620)** — Phil 把两天摸透 Orca 攒下的 37 篇实战笔记压成一篇总纲，讲清 Bot、项目文件夹、工单等角色拆法、工单三张表、前店后厂和 30 秒认知同步，并附 10 张速查图。  
+  @lhfflb · 2026-12-16
 - **[GeminiDock v1.4 接入无头 Colab，一句话调用云端 GPU](https://x.com/hejingzhouai/status/2133142587418792425)** — 何境舟介绍 GeminiDock v1.4 更新：接入谷歌官方无头 Colab 算力，无需打开浏览器，在 Antigravity、Claude Code 或 Codex 里一句话即可按需拉起 T4/A100/H100 等云端 GPU，跑完自动取回结果并销毁实例，另附 v1.4.1 的远程 Mac 稳定性修复。  
   @hejingzhouai · 2026-12-16
+- **[关于上下文压缩所知道的一切](https://x.com/chengyongru/status/2133118826011357482)** — chengyongru 的长文，系统梳理 Agent 上下文压缩的原因与做法，从为什么要压缩讲起。  
+  @chengyongru · 2026-12-16
 - **[手机 5G 连 Orca 卡顿，揪出 Clash TUN 与小火箭分流的坑](https://x.com/zureA255062/status/2133117425445212417)** — 蔚蓝WEILANX 排查手机 5G 远程连 Orca 卡 5–7 秒的原因：Mac 上 Clash Verge TUN 把国内入口流量拐去海外，手机小火箭的直连模块未生效导致流量走代理；解决办法是绑定物理网卡，并用独立配置副本把主域名直连置顶，延迟降到约 30ms，相关配置已开源。  
   @zureA255062 · 2026-12-16
 - **[用小火箭模块给国行 Siri 换上自己选的大模型](https://x.com/Ppayy23/status/2133039411470499872)** — 蒜泥介绍一个开源模块，可在本地拦截国行 Apple 智能中 Siri 发给千问的请求并转发到 DeepSeek、GPT、Claude、Gemini、Grok 等自选模型，给出升级 iOS、导入小火箭模块、开启 HTTPS 解密并信任证书、填写 API Key 的步骤。  
   @Ppayy23 · 2026-12-16
 - **[用国内轻量云 + frp 自建中继，手机连 Mac Orca 从 13 秒降到 50ms](https://x.com/qi9098/status/2133014391008403504)** — Wousp 分享租一台国内轻量云、用 frp 自建私人中继的做法，把手机远程连接 Mac 上 Orca 的晚高峰响应从 6–13 秒压到约 50ms，并给出云端 frps、Mac 端 frpc、代理直连规则和手机配对的 4 步配置及注意事项。  
   @qi9098 · 2026-12-16
+- **[超详细 Orca 教程：从入门到精通，一个人指挥一群 AI Agent](https://x.com/xaiwind/status/2132808136914509988)** — 想风的 Orca 长文教程，介绍这个基于 git worktree 同时运行多个 AI 编程 Agent 的开源 IDE，涵盖安装、界面、多 Agent 协作、审代码与提 PR、orca.yaml、Orca CLI、远程与手机使用、Bots 和常见坑。  
+  @xaiwind · 2026-12-15
 - **[让 Codex 学习 Anthropic 官方 Agent 工程技术并转成 Skills](https://x.com/goan999999/status/2132136165541069104)** — G哥分享让 Codex 系统学习 Anthropic 官方工程博客中 Agent 架构、多智能体、上下文工程、MCP、Skills、Harness 和评估等 16 个方向，并转化为可复用 Skills 的做法，附完整提示词，认为这样能明显增强 Codex 的工程能力。  
   @goan999999 · 2026-12-13
 - **[Orca Bot + Gemini 4 Neon 的 4 个提效技巧](https://x.com/Jackywxsz/status/2130969786704330981)** — Jacky 用 6 分钟实战视频拆解 Orca Bot 搭配 Gemini 4 Neon 的用法：按大领域拆 Bot 而不建派活主控、跨 Bot 用 @ 协作交接、把复用已登录浏览器和防谄媚等规矩写进全局规则，并按任务轻重切换 Gemini 4 模型。  
@@ -788,8 +796,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（19）
+## 娱乐与其他（20）
 
+- **[10 位电影大师的视觉美学](https://x.com/zuozizhen/status/2133113651326484694)** — 左子祯分享一组展示 10 位电影大师视觉美学风格的图片或视频。  
+  @zuozizhen · 2026-12-16
 - **[悬赏求助：解决谷歌邮箱登录时出现带手机号的二维码](https://x.com/YirongHe49025/status/2133052672869851449)** — yirong he 发帖悬赏，寻找能解决谷歌邮箱登录时出现带手机号二维码验证的办法，并请能解决的人带价联系。  
   @YirongHe49025 · 2026-12-16
 - **[12月16日早间羊毛汇总：GPT 额度重置、免费代理与限免软件](https://x.com/fanfankp/status/2132997317783335068)** — fanfan 整理的 12 月 16 日早间羊毛汇总，涵盖 GPT 额度重置与 Chat/Work 合并、日区 Gemini 学生 Pro 掉订阅、DeepSeek 限免、免费代理、公益 API 站、免费域名及多款限免 App 等信息。  
@@ -868,8 +878,12 @@
 
 <a id="cat-8"></a>
 
-## 学习教育与思维（13）
+## 学习教育与思维（15）
 
+- **[一段提示词让 GPT-6.3 发挥全部性能](https://x.com/KinGao476942/status/2133404320502809061)** — Kin 分享一段给 GPT-6.3 Astra 的提示词：让它根据指南全面审查自定义指令、提示词和工作流，删除限制发挥的冗余规则，改以任务目标、交付成果和验收标准重新构建。  
+  @KinGao476942 · 2026-12-17
+- **[顶尖教授讲座：AI 时代如何培养孩子](https://x.com/DeerOdds/status/2132873928863629535)** — 推荐一位顶尖教授的讲座视频，讲解 AI 时代如何培养孩子，以及传统学习中家长该做什么。  
+  @DeerOdds · 2026-12-16
 - **[Dan Koe：如果你在二十多岁感到迷茫，读这篇](https://x.com/thedankoe/status/2132159151375876178)** — Dan Koe 认为稳定职业和确定的人生路径本就是谎言，停滞等于消亡；他建议感到迷茫时先动手去做点什么，在做项目中学习，而不是先把所有知识学完，文末带着读者做一次梳理未来方向的练习。  
   @thedankoe · 2026-12-14
 - **[现实的 7 个层次：没人交给你的人生说明书](https://x.com/Thefishermanm/status/2131059947295162769)** — 一篇葡萄牙语长文提出人并非都活在同一层次的现实里，把意识状态分为七层，逐层讲每层的内在感受、困住人的陷阱和离开的方法，并引用柏拉图、荣格、爱比克泰德、葛吉夫等思想家。  
