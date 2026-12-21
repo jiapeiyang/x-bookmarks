@@ -2,17 +2,17 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **442** 条书签 · 最后更新：2026-12-20 09:17（北京时间）
+共 **444** 条书签 · 最后更新：2026-12-21 09:24（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 109 条
-- [AI 编程与开发工具](#cat-1) — 72 条
+- [AI 编程与开发工具](#cat-1) — 73 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 60 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
 - [Grok Bot 玩法](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 21 条
+- [娱乐与其他](#cat-6) — 22 条
 - [学习教育与思维](#cat-7) — 18 条
 - [银行卡与支付](#cat-8) — 16 条
 
@@ -241,8 +241,10 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（72）
+## AI 编程与开发工具（73）
 
+- **[Codex 还在旧版本就别更新](https://x.com/terryaidev/status/2134609155382194471)** — 鸽鸽鸽鸽德提醒，如果 Codex 仍停留在某个旧版本就千万不要更新，否则今天额度重置后会遭遇严重降智（相当于从 6.3 Astra 掉到 5.6 Luna 的级别）；已经升级的可以按第一条评论重新安装该版本。  
+  @terryaidev · 2026-12-20
 - **[Grok Build 云端 Agent 支持 Mac](https://x.com/build/status/2133990381687918854)** — Grok Build 的 Cloud Agents 现在可以在包括 Mac 在内的各系统上并行运行，能用 Xcode 构建 iOS 应用、在模拟器里测试，并为 PR 录制演示。  
   @build · 2026-12-19
 - **[VPS 装 Orca 再用本机连接的方案](https://x.com/JamesDa55049936/status/2133872403675525135)** — 作者实测在 VPS 上安装 Orca，再用本机去连接，效果很好，推荐「VPS + Orca + 本机」这套用法。  
@@ -822,8 +824,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（21）
+## 娱乐与其他（22）
 
+- **[OPPO Pad Mini 也能跑 macOS](https://x.com/thedavidweng/status/2134499014766993426)** — David Weng 分享 OPPO Pad Mini 可以运行 macOS 的项目发布页，并表示这让选购更加难以抉择。  
+  @thedavidweng · 2026-12-20
 - **[TailRemote 网页远程桌面体验](https://x.com/xinzhi/status/2133578017477902782)** — xinzhi 称赞 TailRemote 比网易 UU 远程流畅，免客户端在浏览器全屏使用，配合虚拟屏可多开无线副屏。  
   @xinzhi · 2026-12-17
 - **[10 位电影大师的视觉美学](https://x.com/zuozizhen/status/2133113651326484694)** — 左子祯分享一组展示 10 位电影大师视觉美学风格的图片或视频。  
