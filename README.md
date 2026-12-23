@@ -2,19 +2,19 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **446** 条书签 · 最后更新：2026-12-22 09:25（北京时间）
+共 **449** 条书签 · 最后更新：2026-12-23 09:19（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 110 条
-- [AI 编程与开发工具](#cat-1) — 74 条
+- [AI 编程与开发工具](#cat-1) — 75 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 60 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
 - [Grok Bot 玩法](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 22 条
+- [娱乐与其他](#cat-6) — 23 条
 - [学习教育与思维](#cat-7) — 18 条
-- [银行卡与支付](#cat-8) — 16 条
+- [银行卡与支付](#cat-8) — 17 条
 
 <a id="cat-0"></a>
 
@@ -243,8 +243,10 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（74）
+## AI 编程与开发工具（75）
 
+- **[手机跨网远程访问家里 Orca 的两套方案](https://x.com/Ka0322Ka/status/2135314599272730812)** — 程序杂念分享出门后用手机连接家里 Orca 的两套跨网方案：纯 Tailscale 直连，以及用公网 VPS（Nginx HTTPS/WSS）加 Tailscale 回源搭私有 Relay，手机不用开 VPN，实测延迟约 20ms，并附安全加固建议。  
+  @Ka0322Ka · 2026-12-22
 - **[Antigravity 推出手机版，可遥控桌面端](https://x.com/dotey/status/2135078941970829647)** — 宝玉介绍 Google Antigravity 推出了手机版，现在可以在手机上远程操控桌面上的 Antigravity 运行。  
   @dotey · 2026-12-22
 - **[Codex 还在旧版本就别更新](https://x.com/terryaidev/status/2134609155382194471)** — 鸽鸽鸽鸽德提醒，如果 Codex 仍停留在某个旧版本就千万不要更新，否则今天额度重置后会遭遇严重降智（相当于从 6.3 Astra 掉到 5.6 Luna 的级别）；已经升级的可以按第一条评论重新安装该版本。  
@@ -828,8 +830,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（22）
+## 娱乐与其他（23）
 
+- **[借土耳其区 Google Workspace 约 9.8 元买 .com 域名](https://x.com/yang132903/status/2134631666257735837)** — 叨叨实测通过 Google Workspace 土耳其区注册，以每年 75 土耳其里拉（约 ¥9.8）拿到 .com 域名，经 Squarespace 验证后把域名托管到 Cloudflare，最后只取消 Workspace 订阅、保留域名，并提醒操作顺序不能反。  
+  @yang132903 · 2026-12-20
 - **[OPPO Pad Mini 也能跑 macOS](https://x.com/thedavidweng/status/2134499014766993426)** — David Weng 分享 OPPO Pad Mini 可以运行 macOS 的项目发布页，并表示这让选购更加难以抉择。  
   @thedavidweng · 2026-12-20
 - **[TailRemote 网页远程桌面体验](https://x.com/xinzhi/status/2133578017477902782)** — xinzhi 称赞 TailRemote 比网易 UU 远程流畅，免客户端在浏览器全屏使用，配合虚拟屏可多开无线副屏。  
@@ -918,10 +922,12 @@
 
 <a id="cat-8"></a>
 
-## 银行卡与支付（16）
+## 银行卡与支付（17）
 
 - **[国内 Visa 绑 Apple Pay 在苹果官网买礼品卡订阅 Claude Pro](https://x.com/theEarlyPanda/status/2132430982628434305)** — 早起的大熊猫图文讲解：把国内 Visa 卡绑进 Apple Pay，在苹果美国官网购买 25 美元礼品卡、刷脸付款，再在手机兑换余额并在 Claude App 内订阅 Pro；附 Purchase Not Completed、隐藏邮箱导致会员对不上、订阅需审核 72 小时三种报错处理，以及作者稳定使用 Claude 的网络配置。  
   @theEarlyPanda · 2026-12-14
+- **[招行 Visa + Apple Pay 买美区礼品卡的账单地址坑](https://x.com/pursuit66666/status/2132313166860410942)** — Seawake 补充招行 Visa 绑 Apple Pay 购买美区苹果礼品卡时的账单地址问题：只填美国地址会被拒，填中国地址显示无效，最终在钱包里保留两个账单地址并勾选美国地址后购买成功。  
+  @pursuit66666 · 2026-12-14
 - **[苹果美国官网用国内信用卡直购美区礼品卡](https://x.com/qiangdzrt/status/2130591633616064658)** — 支付宝上的美区 Apple 礼品卡缺货后，Will 实测在苹果美国官网以游客身份、用国内信用卡购买电子礼品卡并成功收到；第一次填美国免税州账单地址被拒，改成与银行卡一致的国内地址后付款通过。  
   @qiangdzrt · 2026-12-09
 - **[大陆信用卡绑 Apple Pay 直购美区礼品卡](https://x.com/suversal/status/2130131133174358284)** — 针对第三方美区礼品卡下架，作者分享用大陆 Visa/MasterCard 绑定 Apple Pay、在苹果美国官网直购礼品卡的步骤，并提醒账单地址填美国免税区、官网需用 Safari 才能用 Apple Pay 付款。  
