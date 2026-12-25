@@ -2,19 +2,19 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **449** 条书签 · 最后更新：2026-12-23 09:19（北京时间）
+共 **455** 条书签 · 最后更新：2026-12-25 09:17（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 110 条
-- [AI 编程与开发工具](#cat-1) — 75 条
+- [AI 编程与开发工具](#cat-1) — 77 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
-- [翻墙 / VPS / 网络节点](#cat-3) — 60 条
-- [Claude·ChatGPT 账号与订阅](#cat-4) — 38 条
+- [翻墙 / VPS / 网络节点](#cat-3) — 61 条
+- [Claude·ChatGPT 账号与订阅](#cat-4) — 39 条
 - [Grok Bot 玩法](#cat-5) — 37 条
 - [娱乐与其他](#cat-6) — 23 条
-- [学习教育与思维](#cat-7) — 18 条
-- [银行卡与支付](#cat-8) — 17 条
+- [学习教育与思维](#cat-7) — 19 条
+- [银行卡与支付](#cat-8) — 18 条
 
 <a id="cat-0"></a>
 
@@ -243,8 +243,12 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（75）
+## AI 编程与开发工具（77）
 
+- **[Claude Code 创造者 Boris 如今如何使用 Claude Code](https://x.com/dotey/status/2135871874693206425)** — 宝玉翻译 Boris Cherny 的长帖：他现在约 95% 的工作在 Projects 里完成，任务放到云端运行，各场景使用自动模式，并让 Claude 自己验收成果；相比一年前用法变化很大。  
+  @dotey · 2026-12-24
+- **[让 Claude 生成讲解视频和交互说明](https://x.com/bcherny/status/2135821803000156538)** — Boris Cherny 分享在接触新代码库或让 Claude 搭建复杂系统时，会请它生成交互式说明和讲解视频，用来快速理解代码，并在代码评审和技术方案讨论中分享给同事。  
+  @bcherny · 2026-12-24
 - **[手机跨网远程访问家里 Orca 的两套方案](https://x.com/Ka0322Ka/status/2135314599272730812)** — 程序杂念分享出门后用手机连接家里 Orca 的两套跨网方案：纯 Tailscale 直连，以及用公网 VPS（Nginx HTTPS/WSS）加 Tailscale 回源搭私有 Relay，手机不用开 VPN，实测延迟约 20ms，并附安全加固建议。  
   @Ka0322Ka · 2026-12-22
 - **[Antigravity 推出手机版，可遥控桌面端](https://x.com/dotey/status/2135078941970829647)** — 宝玉介绍 Google Antigravity 推出了手机版，现在可以在手机上远程操控桌面上的 Antigravity 运行。  
@@ -545,8 +549,10 @@
 
 <a id="cat-3"></a>
 
-## 翻墙 / VPS / 网络节点（60）
+## 翻墙 / VPS / 网络节点（61）
 
+- **[从 0 到 1 用 AI 搞定 Tailscale 组网](https://x.com/raywang/status/2136004285930615152)** — Ray Wang 把可用的 Tailscale 组网拆成四个阶段，讲清原理和常见坑（代理环境下打洞失败、默认全网互通的安全风险），并附 4 段提示词，方便交给 Claude Code、Codex 或 Cursor 按自己的设备环境配置。  
+  @raywang · 2026-12-24
 - **[一套方案解决海外网络的 5 个麻烦](https://x.com/x_cassielcai/status/2133508136036184331)** — Cassiel Cai 分享用海外 VPS、静态住宅 IP 和机场订阅搭建的方案，实现固定美国住宅 IP 出口、国内直连、大流量分流、Tailscale 远程管理和故障告警。  
   @x_cassielcai · 2026-12-17
 - **[买 DMIT 高端线路 VPS 翻墙是浪费](https://x.com/Colinclean2/status/2133023122865709399)** — 名侦探柯零认为用 DMIT 高端线路机器翻墙纯属浪费，普通人自建用最低配普通线路 VPS 就够看 4K 油管，真要速度不如买 IEPL/IPLC 机场，比养一台高端机划算得多。  
@@ -670,8 +676,10 @@
 
 <a id="cat-4"></a>
 
-## Claude·ChatGPT 账号与订阅（38）
+## Claude·ChatGPT 账号与订阅（39）
 
+- **[Devin 圣诞福利：免费领 30 天 Max 额度](https://x.com/Lovislexus/status/2135846658810544503)** — Lovislexus 介绍 Devin 圣诞活动：有 ChatGPT 账号即可领取免费 30 天、最高相当于 Max 套餐的额度，仅限 Devin 免费套餐用户，需在 1 月 3 日前兑换。  
+  @Lovislexus · 2026-12-24
 - **[国人使用 Claude 终极方案：海外成品号 + 同地区云主机](https://x.com/app_sail/status/2132406034857931037)** — Asa 针对 Claude 最新严格封控，提出从注册到日常登录全程在海外、不引入中国元素的方案：使用欧美日韩等地区注册的 Claude 成品号，搭配同地区的 AWS 云主机，并附账号与云主机订阅的优惠码。  
   @app_sail · 2026-12-14
 - **[Claude 美区手搓成品号，7天封号全额退款](https://x.com/kevinsims3087/status/2129464354319839343)** — 作者出售美区 Claude 纯手搓成品号，承诺 7 天内封号全额退款，并附上个人站台链接。  
@@ -881,8 +889,10 @@
 
 <a id="cat-7"></a>
 
-## 学习教育与思维（18）
+## 学习教育与思维（19）
 
+- **[Google 2026 年最实用的 70 条技巧和提示词](https://x.com/NewsFromGoogle/status/2135763894199050439)** — Google 汇总 2026 年分享过的 70 条实用技巧和提示词，覆盖 Gemini、搜索 AI 模式、地图、Chrome、相册等，包括跟踪机票价格、整理聊天和文件等日常用法。  
+  @NewsFromGoogle · 2026-12-23
 - **[让 AI 主动补认知盲区的神级 Prompt](https://x.com/nana_ai_diary/status/2134228748329525467)** — 分享卡兹克在小红书发的提示词，基于维果茨基「最近发展区」理论，让 AI 每天写一篇拓展认知边界的文章，主动投喂你不知道自己不知道的知识。  
   @nana_ai_diary · 2026-12-19
 - **[推荐：AI 时代的产品创新视频](https://x.com/HiTw93/status/2133856642215334292)** — Tw93 推荐一个讲 AI 时代产品创新的 YouTube 视频，并建议少看震惊体 AI 自媒体，多自己动手折腾和实验。  
@@ -922,8 +932,10 @@
 
 <a id="cat-8"></a>
 
-## 银行卡与支付（17）
+## 银行卡与支付（18）
 
+- **[多个订阅同一天续费时 Rema 怎么处理](https://x.com/marten_maxxx/status/2136120365571068318)** — Maksym Kunytsia 用一段视频说明，当多个订阅在同一天续费时，Rema 会如何处理。  
+  @marten_maxxx · 2026-12-24
 - **[国内 Visa 绑 Apple Pay 在苹果官网买礼品卡订阅 Claude Pro](https://x.com/theEarlyPanda/status/2132430982628434305)** — 早起的大熊猫图文讲解：把国内 Visa 卡绑进 Apple Pay，在苹果美国官网购买 25 美元礼品卡、刷脸付款，再在手机兑换余额并在 Claude App 内订阅 Pro；附 Purchase Not Completed、隐藏邮箱导致会员对不上、订阅需审核 72 小时三种报错处理，以及作者稳定使用 Claude 的网络配置。  
   @theEarlyPanda · 2026-12-14
 - **[招行 Visa + Apple Pay 买美区礼品卡的账单地址坑](https://x.com/pursuit66666/status/2132313166860410942)** — Seawake 补充招行 Visa 绑 Apple Pay 购买美区苹果礼品卡时的账单地址问题：只填美国地址会被拒，填中国地址显示无效，最终在钱包里保留两个账单地址并勾选美国地址后购买成功。  
