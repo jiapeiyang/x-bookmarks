@@ -2,12 +2,12 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **455** 条书签 · 最后更新：2026-12-25 09:17（北京时间）
+共 **456** 条书签 · 最后更新：2026-12-26 09:24（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 110 条
-- [AI 编程与开发工具](#cat-1) — 77 条
+- [AI 编程与开发工具](#cat-1) — 78 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 61 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 39 条
@@ -243,7 +243,7 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（77）
+## AI 编程与开发工具（78）
 
 - **[Claude Code 创造者 Boris 如今如何使用 Claude Code](https://x.com/dotey/status/2135871874693206425)** — 宝玉翻译 Boris Cherny 的长帖：他现在约 95% 的工作在 Projects 里完成，任务放到云端运行，各场景使用自动模式，并让 Claude 自己验收成果；相比一年前用法变化很大。  
   @dotey · 2026-12-24
@@ -327,6 +327,8 @@
   @Khazix0918 · 2026-10-27
 - **[FDE 实战：海量多模态数据清洗](https://x.com/miles_mazy/status/2115006510979801566)** — 以美妆企业项目为例，讲解把小红书、抖音等平台的多模态数据清洗、关联、核验并入库的八步通用链路。  
   @miles_mazy · 2026-10-27
+- **[多智能体系统给工程师带来的新问题](https://x.com/katelyn_lesse/status/2114542280535318557)** — Katelyn Lesse 认为，要让多智能体系统真正解决世界上最难的问题，软件工程师必须解决基础设施、身份与授权、安全隔离，以及监控和紧急停止等问题，现在正是工程师发挥作用的时候。  
+  @katelyn_lesse · 2026-10-26
 - **[用 VPS 搭建自己的 AI API 中转站](https://x.com/0xjackkk/status/2113972267386618086)** — 手把手教你在 VPS 上用 New API（可选 CLIProxyAPI）+ Docker + Nginx + Cloudflare 搭建 AI API 中转站。  
   @0xjackkk · 2026-10-24
 - **[Claude Code 远程方案：Tailscale + SSH + tmux](https://x.com/xiaomovps/status/2113664233493983317)** — 用 Tailscale 组网、SSH 远程、tmux 保持会话，随时随地稳定使用家里电脑上的 Claude Code。  
