@@ -2,7 +2,7 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **456** 条书签 · 最后更新：2026-12-26 09:24（北京时间）
+共 **457** 条书签 · 最后更新：2026-12-28 09:20（北京时间）
 
 ## 目录
 
@@ -12,7 +12,7 @@
 - [翻墙 / VPS / 网络节点](#cat-3) — 61 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 39 条
 - [Grok Bot 玩法](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 23 条
+- [娱乐与其他](#cat-6) — 24 条
 - [学习教育与思维](#cat-7) — 19 条
 - [银行卡与支付](#cat-8) — 18 条
 
@@ -840,8 +840,10 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（23）
+## 娱乐与其他（24）
 
+- **[自研远程桌面：上海手机连深圳 Mac 很流畅](https://x.com/lewangx/status/2136716109604929992)** — LE 展示自己做的远程桌面 App：在上海用安卓手机网络连接深圳办公室的 MacBook Pro，上限设为 4K 120Hz，画面丝滑、几乎无延迟；免费时仍用 UU，收费功能改用自研应用，并在键盘上方加了一排功能键，不用再切换键盘。  
+  @lewangx · 2026-12-26
 - **[借土耳其区 Google Workspace 约 9.8 元买 .com 域名](https://x.com/yang132903/status/2134631666257735837)** — 叨叨实测通过 Google Workspace 土耳其区注册，以每年 75 土耳其里拉（约 ¥9.8）拿到 .com 域名，经 Squarespace 验证后把域名托管到 Cloudflare，最后只取消 Workspace 订阅、保留域名，并提醒操作顺序不能反。  
   @yang132903 · 2026-12-20
 - **[OPPO Pad Mini 也能跑 macOS](https://x.com/thedavidweng/status/2134499014766993426)** — David Weng 分享 OPPO Pad Mini 可以运行 macOS 的项目发布页，并表示这让选购更加难以抉择。  
