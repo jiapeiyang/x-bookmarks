@@ -2,24 +2,30 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **456** 条书签 · 最后更新：2026-12-29 09:22（北京时间）
+共 **470** 条书签 · 最后更新：2026-12-30 09:18（北京时间）
 
 ## 目录
 
-- [AI 创作（视频/游戏/3D）](#cat-0) — 110 条
-- [AI 编程与开发工具](#cat-1) — 78 条
-- [自媒体运营与赚钱](#cat-2) — 70 条
+- [AI 创作（视频/游戏/3D）](#cat-0) — 113 条
+- [AI 编程与开发工具](#cat-1) — 81 条
+- [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 61 条
 - [Claude·ChatGPT 账号与订阅](#cat-4) — 39 条
-- [Grok Bot 玩法](#cat-5) — 37 条
-- [娱乐与其他](#cat-6) — 24 条
+- [Grok Bot 玩法](#cat-5) — 39 条
+- [娱乐与其他](#cat-6) — 29 条
 - [学习教育与思维](#cat-7) — 19 条
 - [银行卡与支付](#cat-8) — 18 条
 
 <a id="cat-0"></a>
 
-## AI 创作（视频/游戏/3D）（110）
+## AI 创作（视频/游戏/3D）（113）
 
+- **[第一人称小星球割草视频的镜头拆解](https://x.com/lemomo_ai/status/2137817887389929702)** — Lemomo 拆解一条在 44 米宽小星球上割草的第一人称一镜到底视频：沉浸感来自主观镜头，皮肤质感来自次表面散射，地面弯曲则用类似《旷野之息》的三角形法则，让屋顶和房子一点点露出来。  
+  @lemomo_ai · 2026-12-29
+- **[20 个可复用的 AI 游戏开发项目](https://x.com/Jackmudr/status/2137751963857211672)** — 整理 20 个游戏开发开源项目，覆盖 Godot、Unity MCP、赛车与飞行模拟、地形和联机等，建议让 AI 先读文档、复用成熟代码，先交出能运行的游戏 Demo。  
+  @Jackmudr · 2026-12-29
+- **[照片交给 Astra 做 20 秒三维冒险短片](https://x.com/lemomo_ai/status/2137419853720142282)** — Lemomo 介绍把实拍或生成的照片交给 Astra，做成 20 秒微型三维冒险短片。提示词只需说明内容、风格和要突出的质感，示例是咖啡杯变成海面、海盗船与八爪鱼搏斗的像素风短片。  
+  @lemomo_ai · 2026-12-28
 - **[会随行走重绘的艺术世界](https://x.com/alexyz/status/2134761963599360244)** — Alex Zerntev 用 GPT-6.3 Astra 构建了一个“通往艺术家内心的传送门”：当你在其中行走时，整个世界会随之重新绘制。  
   @alexyz · 2026-12-21
 - **[可年底变现的吉祥物新春宣传视频 Skills](https://x.com/berryxia/status/2133929614200467566)** — Berryxia 分享一个可用来变现的 Skills，可在年底为中小企业制作吉祥物、IP 新春宣传视频，并以玉兔迎春为例展示效果。  
@@ -243,8 +249,14 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（78）
+## AI 编程与开发工具（81）
 
+- **[用 Vibe Coding 改造物理世界](https://x.com/AlchainHust/status/2137855556123754722)** — 花叔介绍用 Agent 操作嘉立创 EDA CLI 画电路板：从 Agent 状态灯外设，到把名画做成电路板艺术，并做成 Skill。流程是装软件和 Skill、说清用途、先在网页里预览再下单，5 块板大约几十元起。  
+  @AlchainHust · 2026-12-29
+- **[8 个开源 UI 动效库喂给 Muse](https://x.com/halfxai/status/2137719526162858209)** — 提醒不要只对 Muse 说“高级一点”，而要给参考。列出 8 个免费开源 UI 动效库，包括 Liquid Glass React、Motion、NumberFlow、dnd kit、Animate UI、React Bits、Magic UI 和 Bézier Easing，并附可直接复制的提示词。  
+  @halfxai · 2026-12-29
+- **[让 Agent 更自主的 3 个基础 Skill](https://x.com/poteto/status/2137630422595231887)** — lauren 在新项目里用 /design-principles、/project-goals 和 /empirical-research：分别沉淀决策原则、定义项目成功标准，并按原则实证检验新想法。她认为先把原则和目标写清楚并评估后，模型就能更多地代为决策。  
+  @poteto · 2026-12-29
 - **[Claude Code 创造者 Boris 如今如何使用 Claude Code](https://x.com/dotey/status/2135871874693206425)** — 宝玉翻译 Boris Cherny 的长帖：他现在约 95% 的工作在 Projects 里完成，任务放到云端运行，各场景使用自动模式，并让 Claude 自己验收成果；相比一年前用法变化很大。  
   @dotey · 2026-12-24
 - **[让 Claude 生成讲解视频和交互说明](https://x.com/bcherny/status/2135821803000156538)** — Boris Cherny 分享在接触新代码库或让 Claude 搭建复杂系统时，会请它生成交互式说明和讲解视频，用来快速理解代码，并在代码评审和技术方案讨论中分享给同事。  
@@ -404,8 +416,10 @@
 
 <a id="cat-2"></a>
 
-## 自媒体运营与赚钱（70）
+## 自媒体运营与赚钱（71）
 
+- **[开源微信异形红包 Skill](https://x.com/Re7_AI/status/2137504360020287680)** — 睿奇开源 wechat-hongbao，用 Nano Banana 3 和 Image 2.6 根据宠物、头像或插画生成透明底的微信异形红包封面，支持一句话自由发挥或套用模板，并说明上传封面和挂件、手机预览及提交审核的步骤。  
+  @Re7_AI · 2026-12-28
 - **[AI + 儿童教育的闷声发财赛道](https://x.com/Tanghulu188/status/2133891275414020454)** — 夏木介绍借助开源项目做 AI 儿童教育生意的思路，包括用 OpenMAIC 给老师做互动课件、用 StoryCraft 给宝妈做儿童定制绘本，并在小红书变现。  
   @Tanghulu188 · 2026-12-18
 - **[AI 爆款复刻与自媒体矩阵分发教程](https://x.com/Lonely__MH/status/2133494875073257964)** — Lonely 介绍开源插件 popost 复刻社媒爆款视频和图文的实操流程，并讲解自媒体矩阵多平台分发思路。  
@@ -759,8 +773,12 @@
 
 <a id="cat-5"></a>
 
-## Grok Bot 玩法（37）
+## Grok Bot 玩法（39）
 
+- **[透明显示桌面站展示 Grok Bot 进度](https://x.com/Jackmudr/status/2137710691582898397)** — 用 ESP32、1.3 英寸屏、分光棱镜和 3D 打印底座做成画面悬浮的桌面站，接入 Grok Bot 后显示当前任务、完成进度、本周剩余额度和完成提醒。硬件与固件可参考开源的 HoloCubic、HoloCubic\_AIO 和 TFT\_eSPI。  
+  @Jackmudr · 2026-12-29
+- **[SpaceX AI 工程师的 1 小时 Grok Bot 课](https://x.com/huxlab/status/2132497692970598434)** — Hux 推荐一堂约 1 小时的课程，从单 Agent 讲到 loop、graph、多智能体协作、验证和适合 Agent 的架构，并强调 Chief of Staff、PM 加大量 worker 的自主团队，以及用 skills 和 verification 放心把活交出去。  
+  @huxlab · 2026-12-14
 - **[微信聊天记录直通 Grok Bot 开源](https://x.com/cgnot996/status/2119298485803794467)** — 开源工具，可把微信里的聊天记录和文件一键转发给 Grok Bot，省去手动复制搬运。  
   @cgnot996 · 2026-11-08
 - **[用 6 个 Grok Bot 系统化做 X 账号增长](https://x.com/SIAxiom/status/2118947536903999719)** — 对照只靠 AI 批量写推却涨粉停滞的做法，介绍趋势监测、内容复用、策略复盘、竞品研究、回复机会和增长任务这 6 个专用 Bot 如何组成运营闭环。  
@@ -838,8 +856,18 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（24）
+## 娱乐与其他（29）
 
+- **[ESP32 六大芯片怎么选](https://x.com/hongseyanqiu/status/2137883921895542984)** — 按场景梳理 ESP32 的六条路线：便宜小巧选 C3，智能家居选 C6，双频和无线感知选 C5，视觉和掌机选 P4，AI 机器人求稳选 S3，多模态 AI Agent 硬件看 S31，也可先用官方浏览器模拟器试跑。  
+  @hongseyanqiu · 2026-12-29
+- **[会吃文件、越吃越胖的宠物回收站](https://x.com/a1x45h/status/2137856857595330860)** — Akash 做了一个宠物形态的回收站：它会吃掉你丢进去的文件，然后变胖、长大。  
+  @a1x45h · 2026-12-29
+- **[ESP32 手表模块：随身和 Agent 互动](https://x.com/natal1e_c/status/2137766711566668124)** — nat 推荐 ESP32 手表模块：板子很小却集成不少功能，通常不带电池；摄像头是另一块板、经 Wi-Fi 连接。她在试 Mona Mini 界面，方便随时问 Agent、做翻译，并用 SVG 快速做出闪卡或井字棋。  
+  @natal1e_c · 2026-12-29
+- **[开源赛博烟花 PrismBloom](https://x.com/MinLiBuilds/status/2137753544774324685)** — 实践哥介绍开源项目 PrismBloom：用微雪 ESP32-C6-LCD-1.3、分光棱镜和 3D 打印外壳做赛博烟花，支持手机遥控、自定义图案，以及鱼缸、极光、列车等 14 个场景，MIT 协议。  
+  @MinLiBuilds · 2026-12-29
+- **[48 元 ESP32 小黄板的 5 个玩法](https://x.com/SIAxiom/status/2137739945859309914)** — 介绍深圳产 ESP32 小黄板 CYD（ESP32-2432S028R），并整理 5 个开源玩法：AI 员工像素办公室、窗台航空雷达、迷你 Stream Deck、8 人离线答题服务器，以及屏幕里的 3D 生态模拟；同时提醒电阻屏手感和驱动型号差异。  
+  @SIAxiom · 2026-12-29
 - **[自研远程桌面：上海手机连深圳 Mac 很流畅](https://x.com/lewangx/status/2136716109604929992)** — LE 展示自己做的远程桌面 App：在上海用安卓手机网络连接深圳办公室的 MacBook Pro，上限设为 4K 120Hz，画面丝滑、几乎无延迟；免费时仍用 UU，收费功能改用自研应用，并在键盘上方加了一排功能键，不用再切换键盘。  
   @lewangx · 2026-12-26
 - **[借土耳其区 Google Workspace 约 9.8 元买 .com 域名](https://x.com/yang132903/status/2134631666257735837)** — 叨叨实测通过 Google Workspace 土耳其区注册，以每年 75 土耳其里拉（约 ¥9.8）拿到 .com 域名，经 Squarespace 验证后把域名托管到 Cloudflare，最后只取消 Workspace 订阅、保留域名，并提醒操作顺序不能反。  
