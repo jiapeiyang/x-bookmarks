@@ -2,26 +2,32 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **470** 条书签 · 最后更新：2026-12-30 09:18（北京时间）
+共 **481** 条书签 · 最后更新：2026-12-31 09:17（北京时间）
 
 ## 目录
 
-- [AI 创作（视频/游戏/3D）](#cat-0) — 113 条
-- [AI 编程与开发工具](#cat-1) — 81 条
+- [AI 创作（视频/游戏/3D）](#cat-0) — 116 条
+- [AI 编程与开发工具](#cat-1) — 82 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 61 条
-- [Claude·ChatGPT 账号与订阅](#cat-4) — 39 条
-- [Grok Bot 玩法](#cat-5) — 39 条
-- [娱乐与其他](#cat-6) — 29 条
-- [学习教育与思维](#cat-7) — 19 条
+- [Grok Bot 玩法](#cat-4) — 40 条
+- [Claude·ChatGPT 账号与订阅](#cat-5) — 39 条
+- [娱乐与其他](#cat-6) — 34 条
+- [学习教育与思维](#cat-7) — 20 条
 - [银行卡与支付](#cat-8) — 18 条
 
 <a id="cat-0"></a>
 
-## AI 创作（视频/游戏/3D）（113）
+## AI 创作（视频/游戏/3D）（116）
 
+- **[拟物风格的色彩合成器界面](https://x.com/guanmo_ai/status/2138093715604291655)** — 观默发了一段拟物设计短片，展示一台叫 GM-01 Colour Synth 的实体风格设备：屏幕显示胶片渐变，旁边有金属旋钮和一排编号色块按键。  
+  @guanmo_ai · 2026-12-30
+- **[开源《一寸远方》小车场景代码](https://x.com/lumao_2026/status/2137833348915683684)** — ekko 开源了小车相关代码，方便大家一起做更精细的场景。仓库 EKKOLearnAI/inch-away 是《一寸远方》的 Three.js 微缩旅行游戏独立重构工程。  
+  @lumao_2026 · 2026-12-29
 - **[第一人称小星球割草视频的镜头拆解](https://x.com/lemomo_ai/status/2137817887389929702)** — Lemomo 拆解一条在 44 米宽小星球上割草的第一人称一镜到底视频：沉浸感来自主观镜头，皮肤质感来自次表面散射，地面弯曲则用类似《旷野之息》的三角形法则，让屋顶和房子一点点露出来。  
   @lemomo_ai · 2026-12-29
+- **[xQc 用 Vibe Coding 做生命进化游戏](https://x.com/Untethered_X/status/2137797087731565047)** — 不系舟介绍 xQc 用 Vibe Coding 从零做的生命进化游戏：开局一只小生物，靠吞噬其他生物不断进化，玩起来像《大鱼吃小鱼》，再往后又像《孢子》。  
+  @Untethered_X · 2026-12-29
 - **[20 个可复用的 AI 游戏开发项目](https://x.com/Jackmudr/status/2137751963857211672)** — 整理 20 个游戏开发开源项目，覆盖 Godot、Unity MCP、赛车与飞行模拟、地形和联机等，建议让 AI 先读文档、复用成熟代码，先交出能运行的游戏 Demo。  
   @Jackmudr · 2026-12-29
 - **[照片交给 Astra 做 20 秒三维冒险短片](https://x.com/lemomo_ai/status/2137419853720142282)** — Lemomo 介绍把实拍或生成的照片交给 Astra，做成 20 秒微型三维冒险短片。提示词只需说明内容、风格和要突出的质感，示例是咖啡杯变成海面、海盗船与八爪鱼搏斗的像素风短片。  
@@ -249,12 +255,14 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（81）
+## AI 编程与开发工具（82）
 
 - **[用 Vibe Coding 改造物理世界](https://x.com/AlchainHust/status/2137855556123754722)** — 花叔介绍用 Agent 操作嘉立创 EDA CLI 画电路板：从 Agent 状态灯外设，到把名画做成电路板艺术，并做成 Skill。流程是装软件和 Skill、说清用途、先在网页里预览再下单，5 块板大约几十元起。  
   @AlchainHust · 2026-12-29
 - **[8 个开源 UI 动效库喂给 Muse](https://x.com/halfxai/status/2137719526162858209)** — 提醒不要只对 Muse 说“高级一点”，而要给参考。列出 8 个免费开源 UI 动效库，包括 Liquid Glass React、Motion、NumberFlow、dnd kit、Animate UI、React Bits、Magic UI 和 Bézier Easing，并附可直接复制的提示词。  
   @halfxai · 2026-12-29
+- **[Theo 的代码库提速手册](https://x.com/0xjackkk/status/2137651540290830432)** — 贝吉塔Again 整理了 T3 Code CEO Theo 公开的全套 AI 编程配置，称按这套工作流配完后 Agent 执行效率能提升约 4 倍。图里是一份 7 页手册：保留至少 6 个月智能体历史、找计算资源瓶颈、加快工具调用、循环寻找 10 倍收益、把历史转成评估、清理冗余代码，并减少 CI 等待。  
+  @0xjackkk · 2026-12-29
 - **[让 Agent 更自主的 3 个基础 Skill](https://x.com/poteto/status/2137630422595231887)** — lauren 在新项目里用 /design-principles、/project-goals 和 /empirical-research：分别沉淀决策原则、定义项目成功标准，并按原则实证检验新想法。她认为先把原则和目标写清楚并评估后，模型就能更多地代为决策。  
   @poteto · 2026-12-29
 - **[Claude Code 创造者 Boris 如今如何使用 Claude Code](https://x.com/dotey/status/2135871874693206425)** — 宝玉翻译 Boris Cherny 的长帖：他现在约 95% 的工作在 Projects 里完成，任务放到云端运行，各场景使用自动模式，并让 Claude 自己验收成果；相比一年前用法变化很大。  
@@ -690,6 +698,91 @@
 
 <a id="cat-4"></a>
 
+## Grok Bot 玩法（40）
+
+- **[玻璃立方体显示 Grok Bot 任务进度](https://x.com/Psalteric/status/2138267783037157407)** — Psalter 把 AI 任务状态放到桌上的玻璃立方体里：Grok Bot 工作时显示循环动画，另有时钟，完成后显示绿色对勾，不用再盯着标签页。底座屏幕向上照进玻璃棱镜，45 度半反射面把光折向观看者，图像看起来像浮在里面。他还把 treg.ai 的 API 密钥接到 Grok Bot，方便处理自己的任务和项目。  
+  @Psalteric · 2026-12-30
+- **[透明显示桌面站展示 Grok Bot 进度](https://x.com/Jackmudr/status/2137710691582898397)** — 用 ESP32、1.3 英寸屏、分光棱镜和 3D 打印底座做成画面悬浮的桌面站，接入 Grok Bot 后显示当前任务、完成进度、本周剩余额度和完成提醒。硬件与固件可参考开源的 HoloCubic、HoloCubic\_AIO 和 TFT\_eSPI。  
+  @Jackmudr · 2026-12-29
+- **[SpaceX AI 工程师的 1 小时 Grok Bot 课](https://x.com/huxlab/status/2132497692970598434)** — Hux 推荐一堂约 1 小时的课程，从单 Agent 讲到 loop、graph、多智能体协作、验证和适合 Agent 的架构，并强调 Chief of Staff、PM 加大量 worker 的自主团队，以及用 skills 和 verification 放心把活交出去。  
+  @huxlab · 2026-12-14
+- **[微信聊天记录直通 Grok Bot 开源](https://x.com/cgnot996/status/2119298485803794467)** — 开源工具，可把微信里的聊天记录和文件一键转发给 Grok Bot，省去手动复制搬运。  
+  @cgnot996 · 2026-11-08
+- **[用 6 个 Grok Bot 系统化做 X 账号增长](https://x.com/SIAxiom/status/2118947536903999719)** — 对照只靠 AI 批量写推却涨粉停滞的做法，介绍趋势监测、内容复用、策略复盘、竞品研究、回复机会和增长任务这 6 个专用 Bot 如何组成运营闭环。  
+  @SIAxiom · 2026-11-07
+- **[SpaceXAI 放出 146 个免费 Grok Bot 模板](https://x.com/HeLi8866/status/2117986080452698298)** — 盘点官方免费放出的大批 Grok Bot 模板与社区仓库，覆盖搭团队骨架、写代码派活和具体场景用法。  
+  @HeLi8866 · 2026-11-04
+- **[Grok Bot 自动运营小红书：5 个国内 MCP 和 Skill](https://x.com/xiaomovps/status/2117268289038770660)** — 整理小红书、抖音、B 站、飞猪、企业微信等可接入 Grok Bot 的 MCP、Skill 和 CLI。  
+  @xiaomovps · 2026-11-02
+- **[拆解 poteto 的 Grok Bot 使用指南](https://x.com/0xlangeai/status/2117197419779866647)** — 解读 poteto 的 Grok Bot 指南，讲怎样设计 bot 让它少猜、让人少返工，并附可直接用的提示词。  
+  @0xlangeai · 2026-11-02
+- **[Grok Bot出海增长实战](https://x.com/kkkeric_ai/status/2116726197111648426)** — 作者分享一个人加22个Grok Bot运营20多个社媒渠道及SEO、外链、视频和竞品监控的经验。  
+  @kkkeric_ai · 2026-11-01
+- **[用Grok Bot做动画短片](https://x.com/HaileyAILabs/status/2116455418180604317)** — 作者称赞Grok Bot做的动画短片画质和人物表现不输付费AI视频模型，还自带配音和音效。  
+  @HaileyAILabs · 2026-10-31
+- **[用 Grok Bot 找「小号爆款」选题](https://x.com/penny777/status/2116167532172214653)** — 分享一个每天定时让 Grok Bot 抓取指定领域互动异常高的帖子并给出原创视频点子的 Prompt。  
+  @penny777 · 2026-10-30
+- **[开源全平台内容抓取 Bot](https://x.com/kkkeric_ai/status/2116116149796475026)** — 丢一个链接就能抓回 17 个平台的正文、作者、互动数据、原图、无水印视频、字幕和评论，默认全用免费开源方法。  
+  @kkkeric_ai · 2026-10-30
+- **[让其他 Agent 指挥 Grok Bot](https://x.com/cgnot996/status/2115722202712789476)** — 用一个 skill + CLI，让 Codex、Claude Code 列出并调度账号下所有 Grok Bot，还能跨账号派活。  
+  @cgnot996 · 2026-10-29
+- **[用 GrokBot 从新闻里拆解小商机](https://x.com/DongQingAsk/status/2115715262163091499)** — 分享一个把新闻链接拆解成虚拟资料等小商机的 Bot，并搭配小红书、闲鱼、淘宝 Bot 验证可行性。  
+  @DongQingAsk · 2026-10-29
+- **[把 Codex、Claude Code 等接入 Grok Bot](https://x.com/KinGao476942/status/2115592603605557564)** — 给出一组可直接发给总管 Bot 的指令，把 Codex、Claude Code、Gemini、DeepSeek 等接入 Grok Bot，用各自的额度干活。  
+  @KinGao476942 · 2026-10-29
+- **[把 GrokBot 接进 NewMax 调度云电脑](https://x.com/yangyi/status/2115253966355431881)** — 作者把 GrokBot 逆向成插件接到 NewMax，从手机端直接调度它的云电脑干活，省下 API 费用。  
+  @yangyi · 2026-10-28
+- **[各家个人 AI 助理的价格门槛汇总](https://x.com/Shuton_leon/status/2115009002136563920)** — 对比 Grok Bot、GPT Dots、Claude Duet、Gemini Spark 和 Muse 的订阅门槛，Muse 可先免费试用。  
+  @Shuton_leon · 2026-10-27
+- **[四款 Personal Agent 中国大陆实测对比](https://x.com/QianXiguaAI/status/2114994258889638097)** — 钱西瓜用 8 个通用场景实测 Grok Bot、Muse、Dots、Instinct，Grok Bot 以 7/8 完成度领先。  
+  @QianXiguaAI · 2026-10-27
+- **[用 Grok Bot 替换 iPhone Siri](https://x.com/liyue_ai/status/2114570263035789763)** — 作者介绍通过快捷指令和语音快捷方式，用「Hey Grok」唤醒 Grok Bot 语音对话来替代 Siri 的设置步骤。  
+  @liyue_ai · 2026-10-26
+- **[《53 个 Grok Bot 模板》视频版](https://x.com/yaohongan2025/status/2114335185915269293)** — 作者用 Opus 5.5 + Blender 把 9000 多字的 53 个 Grok Bot 模板长文做成 3 分钟视频，按 7 类快速浏览。  
+  @yaohongan2025 · 2026-10-25
+- **[「我看谁不学 Grok bot」Day1：打通 IM 与本地设备](https://x.com/czzzzzzJ_/status/2114204952403030210)** — 讲解把微信变成接收 Bot 成果的入口，以及给常驻工作站配专属管家 Bot 的玩法。  
+  @czzzzzzJ_ · 2026-10-25
+- **[7 个 Grok Bot 副业接单模式](https://x.com/0xluffy_eth/status/2113088019628777551)** — 用 Grok Bot 做副业的 7 种接单模式，含工作流、定价方法、审稿清单和 30 天起步计划。  
+  @0xluffy_eth · 2026-10-22
+- **[发挥 Grok Bot 最强实力的 7 个底层用法](https://x.com/Jackywxsz/status/2112831856777605166)** — 从 Bot 军团分工、产物落盘、知识库打通、Skill、模型混合调度到 Routine 自动化，讲透 Grok Bot 进阶用法。  
+  @Jackywxsz · 2026-10-21
+- **[Grok Bot 新手指南中文学习站](https://x.com/cgnot996/status/2112761781080965416)** — 铁柱AGI整理的开源非官方中文学习站，四篇25章，从跑通第一个任务到触发器与多Bot协作，附案例和模板。  
+  @cgnot996 · 2026-10-21
+- **[53个Grok Bot模板分类合集](https://x.com/yaohongan2025/status/2112348685778489753)** — 按七类场景整理53个可一键复制的Grok Bot调教模板。  
+  @yaohongan2025 · 2026-10-20
+- **[用Grok Bot搭建X运营流程](https://x.com/SIAxiom/status/2111689540792655982)** — 10步用Grok Bot完成选题、创作、定时任务与复盘的X运营方案。  
+  @SIAxiom · 2026-10-18
+- **[Grok Bot接进微信实操](https://x.com/EvanWritesX/status/2111661828749373784)** — 把Grok Bot接入微信，发一句话让它去干活的教程。  
+  @EvanWritesX · 2026-10-18
+- **[Grok Bot是最好的产品](https://x.com/bei351009016/status/2111638973198016621)** — 作者称Grok Bot是最近用过最好的产品。  
+  @bei351009016 · 2026-10-18
+- **[Grok Bot必读文章合集](https://x.com/0xlangeai/status/2111396742264742034)** — 按9个分类整理24篇高阅读量Grok Bot文章。  
+  @0xlangeai · 2026-10-17
+- **[Grok Bot+Pi Agent+DeepSeek省额度](https://x.com/fankaishuoai/status/2111258866877190576)** — 让Grok Bot调度Pi Agent和DeepSeek，避免套餐额度不够用。  
+  @fankaishuoai · 2026-10-17
+- **[微信文章捕手 Bot](https://x.com/cgnot996/status/2110246524185870802)** — 导入这个 Grok Bot 后按引导搭好服务，发公众号文章链接就能抓取全文。  
+  @cgnot996 · 2026-10-14
+- **[用Grok Bot打造纯净时间线](https://x.com/HiTw93/status/2110154365667336695)** — 分享让Grok Bot每晚整理中文推特精选的提示词。  
+  @HiTw93 · 2026-10-14
+- **[AI早报视频提示词](https://x.com/op7418/status/2108148741014458839)** — 上一条的完整提示词，可直接复制给Grok Bot。  
+  @op7418 · 2026-10-08
+- **[Grok Bot每天出AI早报视频](https://x.com/op7418/status/2108148604447883464)** — 让Grok Bot在云端自动生成每日AI早报视频。  
+  @op7418 · 2026-10-08
+- **[Grok Bot接入微信指南](https://x.com/KinGao476942/status/2108132811635032316)** — 把Grok Bot接入微信的保姆级教程与提示词。  
+  @KinGao476942 · 2026-10-08
+- **[自媒体如何用好Grok Bot](https://x.com/KinGao476942/status/2099736121781764594)** — 介绍做自媒体时使用Grok Bot的方法。  
+  @KinGao476942 · 2026-09-15
+- **[用Grok Bot搭建自媒体团队](https://x.com/AdrianPunk115/status/2097311704547987756)** — 保姆级教程：用Grok Bot组建自媒体工作流。  
+  @AdrianPunk115 · 2026-09-08
+- **[Grok Bot 工程师开源的元 skill：自动生成验证 Skill](https://x.com/Saccc_c/status/2095428351595020774)** — 介绍能为每个项目自动创建验收 Skill 的元 skill，重点是项目 CLI 和功能地图两个设计。  
+  @Saccc_c · 2026-09-03
+- **[新手 Grok Bot 25 个功能概念手册](https://x.com/tonychuhai/status/2095087061045051620)** — Tony出海为新手整理的 Grok Bot 25 个核心功能与概念说明。  
+  @tonychuhai · 2026-09-02
+- **[用 SSH 连上 Grok Bot 服务器保姆级教程](https://x.com/0xlangeai/status/2093192039051489662)** — 蓝哥AI 手把手教你通过 SSH 连接 Grok Bot 的云端服务器。  
+  @0xlangeai · 2026-08-28
+
+<a id="cat-5"></a>
+
 ## Claude·ChatGPT 账号与订阅（39）
 
 - **[Devin 圣诞福利：免费领 30 天 Max 额度](https://x.com/Lovislexus/status/2135846658810544503)** — Lovislexus 介绍 Devin 圣诞活动：有 ChatGPT 账号即可领取免费 30 天、最高相当于 Max 套餐的额度，仅限 Devin 免费套餐用户，需在 1 月 3 日前兑换。  
@@ -771,95 +864,20 @@
 - **[美区Apple ID+PayPal+Starryblu订阅Claude](https://x.com/Lonely__MH/status/2093347789459906831)** — 介绍用美区Apple ID、美区PayPal搭配Starryblu卡内购订阅Claude，被封号也方便退款。  
   @Lonely__MH · 2026-08-28
 
-<a id="cat-5"></a>
-
-## Grok Bot 玩法（39）
-
-- **[透明显示桌面站展示 Grok Bot 进度](https://x.com/Jackmudr/status/2137710691582898397)** — 用 ESP32、1.3 英寸屏、分光棱镜和 3D 打印底座做成画面悬浮的桌面站，接入 Grok Bot 后显示当前任务、完成进度、本周剩余额度和完成提醒。硬件与固件可参考开源的 HoloCubic、HoloCubic\_AIO 和 TFT\_eSPI。  
-  @Jackmudr · 2026-12-29
-- **[SpaceX AI 工程师的 1 小时 Grok Bot 课](https://x.com/huxlab/status/2132497692970598434)** — Hux 推荐一堂约 1 小时的课程，从单 Agent 讲到 loop、graph、多智能体协作、验证和适合 Agent 的架构，并强调 Chief of Staff、PM 加大量 worker 的自主团队，以及用 skills 和 verification 放心把活交出去。  
-  @huxlab · 2026-12-14
-- **[微信聊天记录直通 Grok Bot 开源](https://x.com/cgnot996/status/2119298485803794467)** — 开源工具，可把微信里的聊天记录和文件一键转发给 Grok Bot，省去手动复制搬运。  
-  @cgnot996 · 2026-11-08
-- **[用 6 个 Grok Bot 系统化做 X 账号增长](https://x.com/SIAxiom/status/2118947536903999719)** — 对照只靠 AI 批量写推却涨粉停滞的做法，介绍趋势监测、内容复用、策略复盘、竞品研究、回复机会和增长任务这 6 个专用 Bot 如何组成运营闭环。  
-  @SIAxiom · 2026-11-07
-- **[SpaceXAI 放出 146 个免费 Grok Bot 模板](https://x.com/HeLi8866/status/2117986080452698298)** — 盘点官方免费放出的大批 Grok Bot 模板与社区仓库，覆盖搭团队骨架、写代码派活和具体场景用法。  
-  @HeLi8866 · 2026-11-04
-- **[Grok Bot 自动运营小红书：5 个国内 MCP 和 Skill](https://x.com/xiaomovps/status/2117268289038770660)** — 整理小红书、抖音、B 站、飞猪、企业微信等可接入 Grok Bot 的 MCP、Skill 和 CLI。  
-  @xiaomovps · 2026-11-02
-- **[拆解 poteto 的 Grok Bot 使用指南](https://x.com/0xlangeai/status/2117197419779866647)** — 解读 poteto 的 Grok Bot 指南，讲怎样设计 bot 让它少猜、让人少返工，并附可直接用的提示词。  
-  @0xlangeai · 2026-11-02
-- **[Grok Bot出海增长实战](https://x.com/kkkeric_ai/status/2116726197111648426)** — 作者分享一个人加22个Grok Bot运营20多个社媒渠道及SEO、外链、视频和竞品监控的经验。  
-  @kkkeric_ai · 2026-11-01
-- **[用Grok Bot做动画短片](https://x.com/HaileyAILabs/status/2116455418180604317)** — 作者称赞Grok Bot做的动画短片画质和人物表现不输付费AI视频模型，还自带配音和音效。  
-  @HaileyAILabs · 2026-10-31
-- **[用 Grok Bot 找「小号爆款」选题](https://x.com/penny777/status/2116167532172214653)** — 分享一个每天定时让 Grok Bot 抓取指定领域互动异常高的帖子并给出原创视频点子的 Prompt。  
-  @penny777 · 2026-10-30
-- **[开源全平台内容抓取 Bot](https://x.com/kkkeric_ai/status/2116116149796475026)** — 丢一个链接就能抓回 17 个平台的正文、作者、互动数据、原图、无水印视频、字幕和评论，默认全用免费开源方法。  
-  @kkkeric_ai · 2026-10-30
-- **[让其他 Agent 指挥 Grok Bot](https://x.com/cgnot996/status/2115722202712789476)** — 用一个 skill + CLI，让 Codex、Claude Code 列出并调度账号下所有 Grok Bot，还能跨账号派活。  
-  @cgnot996 · 2026-10-29
-- **[用 GrokBot 从新闻里拆解小商机](https://x.com/DongQingAsk/status/2115715262163091499)** — 分享一个把新闻链接拆解成虚拟资料等小商机的 Bot，并搭配小红书、闲鱼、淘宝 Bot 验证可行性。  
-  @DongQingAsk · 2026-10-29
-- **[把 Codex、Claude Code 等接入 Grok Bot](https://x.com/KinGao476942/status/2115592603605557564)** — 给出一组可直接发给总管 Bot 的指令，把 Codex、Claude Code、Gemini、DeepSeek 等接入 Grok Bot，用各自的额度干活。  
-  @KinGao476942 · 2026-10-29
-- **[把 GrokBot 接进 NewMax 调度云电脑](https://x.com/yangyi/status/2115253966355431881)** — 作者把 GrokBot 逆向成插件接到 NewMax，从手机端直接调度它的云电脑干活，省下 API 费用。  
-  @yangyi · 2026-10-28
-- **[各家个人 AI 助理的价格门槛汇总](https://x.com/Shuton_leon/status/2115009002136563920)** — 对比 Grok Bot、GPT Dots、Claude Duet、Gemini Spark 和 Muse 的订阅门槛，Muse 可先免费试用。  
-  @Shuton_leon · 2026-10-27
-- **[四款 Personal Agent 中国大陆实测对比](https://x.com/QianXiguaAI/status/2114994258889638097)** — 钱西瓜用 8 个通用场景实测 Grok Bot、Muse、Dots、Instinct，Grok Bot 以 7/8 完成度领先。  
-  @QianXiguaAI · 2026-10-27
-- **[用 Grok Bot 替换 iPhone Siri](https://x.com/liyue_ai/status/2114570263035789763)** — 作者介绍通过快捷指令和语音快捷方式，用「Hey Grok」唤醒 Grok Bot 语音对话来替代 Siri 的设置步骤。  
-  @liyue_ai · 2026-10-26
-- **[《53 个 Grok Bot 模板》视频版](https://x.com/yaohongan2025/status/2114335185915269293)** — 作者用 Opus 5.5 + Blender 把 9000 多字的 53 个 Grok Bot 模板长文做成 3 分钟视频，按 7 类快速浏览。  
-  @yaohongan2025 · 2026-10-25
-- **[「我看谁不学 Grok bot」Day1：打通 IM 与本地设备](https://x.com/czzzzzzJ_/status/2114204952403030210)** — 讲解把微信变成接收 Bot 成果的入口，以及给常驻工作站配专属管家 Bot 的玩法。  
-  @czzzzzzJ_ · 2026-10-25
-- **[7 个 Grok Bot 副业接单模式](https://x.com/0xluffy_eth/status/2113088019628777551)** — 用 Grok Bot 做副业的 7 种接单模式，含工作流、定价方法、审稿清单和 30 天起步计划。  
-  @0xluffy_eth · 2026-10-22
-- **[发挥 Grok Bot 最强实力的 7 个底层用法](https://x.com/Jackywxsz/status/2112831856777605166)** — 从 Bot 军团分工、产物落盘、知识库打通、Skill、模型混合调度到 Routine 自动化，讲透 Grok Bot 进阶用法。  
-  @Jackywxsz · 2026-10-21
-- **[Grok Bot 新手指南中文学习站](https://x.com/cgnot996/status/2112761781080965416)** — 铁柱AGI整理的开源非官方中文学习站，四篇25章，从跑通第一个任务到触发器与多Bot协作，附案例和模板。  
-  @cgnot996 · 2026-10-21
-- **[53个Grok Bot模板分类合集](https://x.com/yaohongan2025/status/2112348685778489753)** — 按七类场景整理53个可一键复制的Grok Bot调教模板。  
-  @yaohongan2025 · 2026-10-20
-- **[用Grok Bot搭建X运营流程](https://x.com/SIAxiom/status/2111689540792655982)** — 10步用Grok Bot完成选题、创作、定时任务与复盘的X运营方案。  
-  @SIAxiom · 2026-10-18
-- **[Grok Bot接进微信实操](https://x.com/EvanWritesX/status/2111661828749373784)** — 把Grok Bot接入微信，发一句话让它去干活的教程。  
-  @EvanWritesX · 2026-10-18
-- **[Grok Bot是最好的产品](https://x.com/bei351009016/status/2111638973198016621)** — 作者称Grok Bot是最近用过最好的产品。  
-  @bei351009016 · 2026-10-18
-- **[Grok Bot必读文章合集](https://x.com/0xlangeai/status/2111396742264742034)** — 按9个分类整理24篇高阅读量Grok Bot文章。  
-  @0xlangeai · 2026-10-17
-- **[Grok Bot+Pi Agent+DeepSeek省额度](https://x.com/fankaishuoai/status/2111258866877190576)** — 让Grok Bot调度Pi Agent和DeepSeek，避免套餐额度不够用。  
-  @fankaishuoai · 2026-10-17
-- **[微信文章捕手 Bot](https://x.com/cgnot996/status/2110246524185870802)** — 导入这个 Grok Bot 后按引导搭好服务，发公众号文章链接就能抓取全文。  
-  @cgnot996 · 2026-10-14
-- **[用Grok Bot打造纯净时间线](https://x.com/HiTw93/status/2110154365667336695)** — 分享让Grok Bot每晚整理中文推特精选的提示词。  
-  @HiTw93 · 2026-10-14
-- **[AI早报视频提示词](https://x.com/op7418/status/2108148741014458839)** — 上一条的完整提示词，可直接复制给Grok Bot。  
-  @op7418 · 2026-10-08
-- **[Grok Bot每天出AI早报视频](https://x.com/op7418/status/2108148604447883464)** — 让Grok Bot在云端自动生成每日AI早报视频。  
-  @op7418 · 2026-10-08
-- **[Grok Bot接入微信指南](https://x.com/KinGao476942/status/2108132811635032316)** — 把Grok Bot接入微信的保姆级教程与提示词。  
-  @KinGao476942 · 2026-10-08
-- **[自媒体如何用好Grok Bot](https://x.com/KinGao476942/status/2099736121781764594)** — 介绍做自媒体时使用Grok Bot的方法。  
-  @KinGao476942 · 2026-09-15
-- **[用Grok Bot搭建自媒体团队](https://x.com/AdrianPunk115/status/2097311704547987756)** — 保姆级教程：用Grok Bot组建自媒体工作流。  
-  @AdrianPunk115 · 2026-09-08
-- **[Grok Bot 工程师开源的元 skill：自动生成验证 Skill](https://x.com/Saccc_c/status/2095428351595020774)** — 介绍能为每个项目自动创建验收 Skill 的元 skill，重点是项目 CLI 和功能地图两个设计。  
-  @Saccc_c · 2026-09-03
-- **[新手 Grok Bot 25 个功能概念手册](https://x.com/tonychuhai/status/2095087061045051620)** — Tony出海为新手整理的 Grok Bot 25 个核心功能与概念说明。  
-  @tonychuhai · 2026-09-02
-- **[用 SSH 连上 Grok Bot 服务器保姆级教程](https://x.com/0xlangeai/status/2093192039051489662)** — 蓝哥AI 手把手教你通过 SSH 连接 Grok Bot 的云端服务器。  
-  @0xlangeai · 2026-08-28
-
 <a id="cat-6"></a>
 
-## 娱乐与其他（29）
+## 娱乐与其他（34）
 
+- **[开野远程服务器端开源](https://x.com/lewangx/status/2138316918948061482)** — LE 开源开野远程的服务器端代码，MIT 协议。这是一个几乎完全由 AI 做的远程桌面程序，P2P 直连免费，一个程序就能搭好信令、STUN/TURN、加密中转、管理后台和网页客户端，画面和操作端到端加密。  
+  @lewangx · 2026-12-31
+- **[玻璃棱镜桌面装置大约 150 美元](https://x.com/Psalteric/status/2138297847745335365)** — Psalter 回复说这套零件大约 150 美元：ESP32-S3、4 英寸圆形 IPS 屏、K9 玻璃棱镜和 3D 打印底座。棱镜最贵，一块 70mm 的可能比其余零件加起来还贵。  
+  @Psalteric · 2026-12-30
+- **[开野远程：一周做出的全平台远程桌面](https://x.com/lewangx/status/2137945866334056751)** — LE 用一周做了全平台远程桌面「开野远程」，称几乎全部开发只用了一个 20 美元的订阅账号。他实测过 Mac、安卓、iOS 和 Windows，P2P 直连免费，并做了端到端加密。  
+  @lewangx · 2026-12-30
 - **[ESP32 六大芯片怎么选](https://x.com/hongseyanqiu/status/2137883921895542984)** — 按场景梳理 ESP32 的六条路线：便宜小巧选 C3，智能家居选 C6，双频和无线感知选 C5，视觉和掌机选 P4，AI 机器人求稳选 S3，多模态 AI Agent 硬件看 S31，也可先用官方浏览器模拟器试跑。  
   @hongseyanqiu · 2026-12-29
+- **[土豆姐直播的 OpenCils 翻译版](https://x.com/Huanusa/status/2137858672122269944)** — Huan 说很多人在找土豆姐的这场直播，并放出 OpenCils 的翻译版，建议先收藏、回头慢慢看。画面里是 Lauren Tan（@poteto）和 Matt Palmer（@mattyp）对谈。  
+  @Huanusa · 2026-12-29
 - **[会吃文件、越吃越胖的宠物回收站](https://x.com/a1x45h/status/2137856857595330860)** — Akash 做了一个宠物形态的回收站：它会吃掉你丢进去的文件，然后变胖、长大。  
   @a1x45h · 2026-12-29
 - **[ESP32 手表模块：随身和 Agent 互动](https://x.com/natal1e_c/status/2137766711566668124)** — nat 推荐 ESP32 手表模块：板子很小却集成不少功能，通常不带电池；摄像头是另一块板、经 Wi-Fi 连接。她在试 Mona Mini 界面，方便随时问 Agent、做翻译，并用 SVG 快速做出闪卡或井字棋。  
@@ -868,6 +886,8 @@
   @MinLiBuilds · 2026-12-29
 - **[48 元 ESP32 小黄板的 5 个玩法](https://x.com/SIAxiom/status/2137739945859309914)** — 介绍深圳产 ESP32 小黄板 CYD（ESP32-2432S028R），并整理 5 个开源玩法：AI 员工像素办公室、窗台航空雷达、迷你 Stream Deck、8 人离线答题服务器，以及屏幕里的 3D 生态模拟；同时提醒电阻屏手感和驱动型号差异。  
   @SIAxiom · 2026-12-29
+- **[5×4 毫米雷达做成手腕触控板](https://x.com/tspy/status/2137728279331447095)** — yishan 介绍一块约 5×4 毫米的雷达，戴在手腕上当触控板，支持移动、点击、力度和多点操作，准确度约 92.8%。  
+  @tspy · 2026-12-29
 - **[自研远程桌面：上海手机连深圳 Mac 很流畅](https://x.com/lewangx/status/2136716109604929992)** — LE 展示自己做的远程桌面 App：在上海用安卓手机网络连接深圳办公室的 MacBook Pro，上限设为 4K 120Hz，画面丝滑、几乎无延迟；免费时仍用 UU，收费功能改用自研应用，并在键盘上方加了一排功能键，不用再切换键盘。  
   @lewangx · 2026-12-26
 - **[借土耳其区 Google Workspace 约 9.8 元买 .com 域名](https://x.com/yang132903/status/2134631666257735837)** — 叨叨实测通过 Google Workspace 土耳其区注册，以每年 75 土耳其里拉（约 ¥9.8）拿到 .com 域名，经 Squarespace 验证后把域名托管到 Cloudflare，最后只取消 Workspace 订阅、保留域名，并提醒操作顺序不能反。  
@@ -919,8 +939,10 @@
 
 <a id="cat-7"></a>
 
-## 学习教育与思维（19）
+## 学习教育与思维（20）
 
+- **[被称作最好的启蒙教育与社会实践课](https://x.com/CloserLool/status/2137885695305982298)** — 张潮阳Closer 发了一段视频，称这才是最好的启蒙教育和社会实践课，并强烈建议当父亲的人都看一下。  
+  @CloserLool · 2026-12-29
 - **[Google 2026 年最实用的 70 条技巧和提示词](https://x.com/NewsFromGoogle/status/2135763894199050439)** — Google 汇总 2026 年分享过的 70 条实用技巧和提示词，覆盖 Gemini、搜索 AI 模式、地图、Chrome、相册等，包括跟踪机票价格、整理聊天和文件等日常用法。  
   @NewsFromGoogle · 2026-12-23
 - **[让 AI 主动补认知盲区的神级 Prompt](https://x.com/nana_ai_diary/status/2134228748329525467)** — 分享卡兹克在小红书发的提示词，基于维果茨基「最近发展区」理论，让 AI 每天写一篇拓展认知边界的文章，主动投喂你不知道自己不知道的知识。  
