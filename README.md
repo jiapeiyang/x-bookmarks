@@ -2,17 +2,17 @@
 
 🔗 在线浏览（支持分类筛选与全文搜索）：**https://jiapeiyang.github.io/x-bookmarks/**
 
-共 **481** 条书签 · 最后更新：2026-12-31 09:17（北京时间）
+共 **483** 条书签 · 最后更新：2027-01-01 09:18（北京时间）
 
 ## 目录
 
 - [AI 创作（视频/游戏/3D）](#cat-0) — 116 条
-- [AI 编程与开发工具](#cat-1) — 82 条
+- [AI 编程与开发工具](#cat-1) — 83 条
 - [自媒体运营与赚钱](#cat-2) — 71 条
 - [翻墙 / VPS / 网络节点](#cat-3) — 61 条
 - [Grok Bot 玩法](#cat-4) — 40 条
 - [Claude·ChatGPT 账号与订阅](#cat-5) — 39 条
-- [娱乐与其他](#cat-6) — 34 条
+- [娱乐与其他](#cat-6) — 35 条
 - [学习教育与思维](#cat-7) — 20 条
 - [银行卡与支付](#cat-8) — 18 条
 
@@ -255,8 +255,10 @@
 
 <a id="cat-1"></a>
 
-## AI 编程与开发工具（82）
+## AI 编程与开发工具（83）
 
+- **[陈大黄整理 2026 全场景主力技术栈](https://x.com/realchendahuang/status/2138641223929995655)** — 陈大黄在 2026 最后一天整理了自己全场景主力在用的技术栈，覆盖全栈 Web、前端工具链、Cloudflare 边缘服务、Go 与 Rust 后端、数据库和存储、跨平台桌面端、原生移动端，以及抓数脚本和本地部署。  
+  @realchendahuang · 2026-12-31
 - **[用 Vibe Coding 改造物理世界](https://x.com/AlchainHust/status/2137855556123754722)** — 花叔介绍用 Agent 操作嘉立创 EDA CLI 画电路板：从 Agent 状态灯外设，到把名画做成电路板艺术，并做成 Skill。流程是装软件和 Skill、说清用途、先在网页里预览再下单，5 块板大约几十元起。  
   @AlchainHust · 2026-12-29
 - **[8 个开源 UI 动效库喂给 Muse](https://x.com/halfxai/status/2137719526162858209)** — 提醒不要只对 Muse 说“高级一点”，而要给参考。列出 8 个免费开源 UI 动效库，包括 Liquid Glass React、Motion、NumberFlow、dnd kit、Animate UI、React Bits、Magic UI 和 Bézier Easing，并附可直接复制的提示词。  
@@ -866,12 +868,14 @@
 
 <a id="cat-6"></a>
 
-## 娱乐与其他（34）
+## 娱乐与其他（35）
 
 - **[开野远程服务器端开源](https://x.com/lewangx/status/2138316918948061482)** — LE 开源开野远程的服务器端代码，MIT 协议。这是一个几乎完全由 AI 做的远程桌面程序，P2P 直连免费，一个程序就能搭好信令、STUN/TURN、加密中转、管理后台和网页客户端，画面和操作端到端加密。  
   @lewangx · 2026-12-31
 - **[玻璃棱镜桌面装置大约 150 美元](https://x.com/Psalteric/status/2138297847745335365)** — Psalter 回复说这套零件大约 150 美元：ESP32-S3、4 英寸圆形 IPS 屏、K9 玻璃棱镜和 3D 打印底座。棱镜最贵，一块 70mm 的可能比其余零件加起来还贵。  
   @Psalteric · 2026-12-30
+- **[The seasons of prompting](https://x.com/evancoutre/status/2138096474269655373)** — Evan Coutre 发了一组视频，配文是 “The seasons of prompting”。  
+  @evancoutre · 2026-12-30
 - **[开野远程：一周做出的全平台远程桌面](https://x.com/lewangx/status/2137945866334056751)** — LE 用一周做了全平台远程桌面「开野远程」，称几乎全部开发只用了一个 20 美元的订阅账号。他实测过 Mac、安卓、iOS 和 Windows，P2P 直连免费，并做了端到端加密。  
   @lewangx · 2026-12-30
 - **[ESP32 六大芯片怎么选](https://x.com/hongseyanqiu/status/2137883921895542984)** — 按场景梳理 ESP32 的六条路线：便宜小巧选 C3，智能家居选 C6，双频和无线感知选 C5，视觉和掌机选 P4，AI 机器人求稳选 S3，多模态 AI Agent 硬件看 S31，也可先用官方浏览器模拟器试跑。  
